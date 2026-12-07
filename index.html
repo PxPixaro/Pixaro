@@ -1,97 +1,726 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Pixaro | Premium Product Image Editing Studio</title>
-  <meta name="description" content="Pixaro transforms mobile product photos and catalog images into clean PNG/JPG visuals, premium retouching, realistic depth, e-commerce-ready images and creative design assets." />
-  <style>
-    :root{
-      --white:#ffffff;--paper:#fffdf8;--cream:#faf7ef;--ink:#111827;--slate:#334155;--muted:#667085;--gold:#c79a2b;--gold2:#f2d279;--gold3:#fff1bd;--dark:#0f172a;--blue:#1d4ed8;--line:rgba(17,24,39,.10);--shadow:0 22px 70px rgba(15,23,42,.14);--shadow2:0 12px 35px rgba(15,23,42,.10);--radius:28px;--max:1180px;
-    }
-    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,Segoe UI,Arial,sans-serif;color:var(--ink);background:linear-gradient(180deg,var(--paper),#fff 46%,var(--cream));overflow-x:hidden}body:before{content:"";position:fixed;inset:0;z-index:-2;background:radial-gradient(circle at 10% 8%,rgba(199,154,43,.16),transparent 27%),radial-gradient(circle at 86% 12%,rgba(29,78,216,.08),transparent 29%),linear-gradient(90deg,rgba(17,24,39,.035) 1px,transparent 1px),linear-gradient(rgba(17,24,39,.035) 1px,transparent 1px);background-size:auto,auto,54px 54px,54px 54px;mask-image:linear-gradient(180deg,#000 0,#000 74%,transparent 100%)}a{color:inherit;text-decoration:none}img,video{max-width:100%;display:block}button,input,select,textarea{font:inherit}.container{width:min(var(--max),calc(100% - 30px));margin:auto}.section{padding:88px 0}.eyebrow{display:inline-flex;align-items:center;gap:8px;padding:9px 14px;border-radius:999px;background:rgba(199,154,43,.11);border:1px solid rgba(199,154,43,.25);color:#835d11;font-size:12px;font-weight:950;letter-spacing:.13em;text-transform:uppercase}.accent{color:var(--gold)}h1,h2,h3,p{margin-top:0}h1{margin:18px 0;font-size:clamp(42px,7vw,86px);line-height:.92;letter-spacing:-.075em}h2{margin:14px 0;font-size:clamp(32px,4.8vw,60px);line-height:1;letter-spacing:-.055em}h3{margin:0 0 10px;font-size:23px;letter-spacing:-.03em}p{color:var(--muted);font-size:16px;line-height:1.75}.lead{font-size:18px;max-width:720px}.topbar{position:sticky;top:0;z-index:80;background:rgba(255,255,255,.82);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}.nav{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:12px 0}.brand{display:flex;align-items:center;gap:12px}.brand img{width:58px;height:58px;object-fit:contain;border-radius:18px;background:#fff;box-shadow:var(--shadow2);border:1px solid rgba(199,154,43,.18)}.brand strong{display:block;font-size:21px}.brand span{display:block;margin-top:4px;color:var(--muted);font-size:11px;font-weight:800;letter-spacing:.12em;text-transform:uppercase}.nav-menu{display:flex;align-items:center;gap:18px;flex-wrap:wrap}.nav-menu a{font-size:13px;font-weight:850;color:#475569}.nav-menu a:hover{color:var(--gold)}.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 22px;border-radius:999px;border:1px solid transparent;font-weight:950;transition:.28s ease;position:relative;overflow:hidden;cursor:pointer;white-space:nowrap}.btn:before{content:"";position:absolute;top:-70%;left:-45%;width:32%;height:240%;transform:rotate(18deg);background:linear-gradient(90deg,transparent,rgba(255,255,255,.74),transparent);transition:.75s}.btn:hover:before{left:125%}.btn:hover{transform:translateY(-3px);box-shadow:0 18px 38px rgba(15,23,42,.16)}.btn-primary{background:linear-gradient(135deg,var(--gold3),var(--gold));color:#111}.btn-dark{background:var(--dark);color:#fff}.btn-light{background:#fff;color:var(--ink);border-color:var(--line)}.hero{padding:120px 0 70px;min-height:92vh;display:flex;align-items:center}.hero-grid{display:grid;grid-template-columns:1.03fr .97fr;gap:36px;align-items:center}.hero-actions{display:flex;gap:13px;flex-wrap:wrap;margin:30px 0}.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;max-width:520px}.stat,.card,.surface{background:rgba(255,255,255,.86);border:1px solid var(--line);box-shadow:var(--shadow2);border-radius:var(--radius);position:relative;overflow:hidden}.stat{padding:16px;border-radius:20px}.stat b{display:block;color:var(--gold);font-size:22px;margin-bottom:6px}.stat span{color:var(--muted);font-size:12px;line-height:1.45}.card{padding:26px;transition:.32s ease;transform-style:preserve-3d}.card:hover{transform:translateY(-8px) rotateX(1deg);box-shadow:var(--shadow);border-color:rgba(199,154,43,.30)}.card:after,.surface:after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(135deg,rgba(255,255,255,.66),transparent 35%,rgba(199,154,43,.055));}.card>*,.surface>*{position:relative;z-index:2}.hero-visual{padding:22px;border-radius:34px;background:linear-gradient(145deg,#fff,#f4f7fb);box-shadow:var(--shadow);perspective:1200px}.visual-card{border-radius:28px;overflow:hidden;background:#fff;border:1px solid rgba(199,154,43,.20);box-shadow:0 28px 60px rgba(15,23,42,.16);transform:rotateX(5deg) rotateY(-6deg);transition:.45s}.hero-visual:hover .visual-card{transform:rotateX(0) rotateY(0) translateY(-6px)}.visual-card video{width:100%;aspect-ratio:16/10;object-fit:cover;background:#111}.visual-foot{display:grid;grid-template-columns:auto 1fr;gap:14px;align-items:center;padding:16px}.visual-foot img{width:76px;height:76px;object-fit:contain}.visual-foot b{display:block}.section-head{max-width:820px;margin-bottom:30px}.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.icon{width:56px;height:56px;border-radius:18px;background:linear-gradient(135deg,rgba(199,154,43,.18),rgba(29,78,216,.08));display:grid;place-items:center;font-size:25px;margin-bottom:16px}.num{display:inline-grid;place-items:center;min-width:52px;height:36px;border-radius:999px;background:linear-gradient(135deg,var(--gold3),var(--gold));font-weight:1000;margin-bottom:15px}.dark-band{padding:34px;border-radius:36px;background:linear-gradient(135deg,#0f172a,#1e293b);color:#fff;box-shadow:var(--shadow);overflow:hidden}.dark-band p{color:#cbd5e1}.logo-row{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.logo-tile{min-height:130px;border-radius:24px;background:#fff;border:1px solid var(--line);display:grid;place-items:center;padding:22px;transition:.3s;box-shadow:var(--shadow2)}.logo-tile:hover{transform:translateY(-6px);box-shadow:var(--shadow)}.logo-tile img{max-height:92px;object-fit:contain}.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.gallery a{display:block;border-radius:22px;overflow:hidden;background:#fff;border:1px solid var(--line);box-shadow:var(--shadow2);transition:.28s}.gallery a:hover{transform:translateY(-6px) scale(1.01);box-shadow:var(--shadow);border-color:rgba(199,154,43,.32)}.gallery img{width:100%;aspect-ratio:4/3;object-fit:cover}.frame-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.frame{border-radius:28px;background:#fff;padding:14px;border:1px solid rgba(255,255,255,.16);box-shadow:0 24px 58px rgba(0,0,0,.22);transition:.35s}.frame:hover{transform:translateY(-8px)}.frame img{border-radius:20px;aspect-ratio:16/10;width:100%;object-fit:cover}.frame b{display:block;margin:12px 4px 2px;color:#fff}.price{font-size:40px;font-weight:1000;color:var(--gold);letter-spacing:-.05em}.table{background:#fff;border:1px solid var(--line);border-radius:24px;overflow:hidden}.row{display:grid;grid-template-columns:1fr .65fr 1fr;gap:12px;padding:14px 17px;border-bottom:1px solid var(--line);color:var(--muted)}.row:first-child{background:#f8fafc;color:var(--ink);font-weight:950}.row:last-child{border-bottom:0}.row b{color:var(--gold)}.cta{padding:34px;display:grid;grid-template-columns:1fr auto;gap:22px;align-items:center;background:linear-gradient(135deg,#fff,#fff7df)}.contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:18px}.contact-list{display:grid;gap:12px}.contact-item{padding:16px;border-radius:18px;background:#fff;border:1px solid var(--line)}.contact-item b{display:block;color:var(--gold);margin-bottom:5px}input,select,textarea{width:100%;padding:15px 16px;border-radius:16px;border:1px solid var(--line);background:#fff;color:var(--ink);outline:none}input:focus,select:focus,textarea:focus{border-color:rgba(199,154,43,.58);box-shadow:0 0 0 4px rgba(199,154,43,.12)}textarea{min-height:130px;resize:vertical}.form{display:grid;gap:12px}.form-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.footer{padding:36px 0}.footer-shell{padding:30px;border-radius:32px;background:var(--dark);color:#fff}.footer-grid{display:grid;grid-template-columns:1.2fr .8fr .9fr;gap:22px}.footer p,.footer a{color:#cbd5e1}.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:22px;padding-top:18px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;color:#cbd5e1;font-size:13px}.whatsapp{position:fixed;right:18px;bottom:18px;z-index:90;background:#16a34a;color:#fff;min-height:52px;padding:0 18px;border-radius:999px;display:inline-flex;align-items:center;font-weight:950;box-shadow:0 18px 36px rgba(22,163,74,.30);transition:.25s}.whatsapp:hover{transform:translateY(-4px) scale(1.03)}@media(max-width:1050px){.hero-grid,.contact-grid,.footer-grid,.cta{grid-template-columns:1fr}.grid-4,.grid-3,.gallery,.logo-row{grid-template-columns:repeat(2,1fr)}.stats{grid-template-columns:repeat(2,1fr)}}@media(max-width:720px){.section{padding:56px 0}.hero{padding:96px 0 50px;min-height:auto}.nav-menu{display:none}.brand img{width:48px;height:48px}.hero-actions .btn{width:100%}.stats,.grid-4,.grid-3,.grid-2,.gallery,.logo-row,.frame-grid,.form-grid{grid-template-columns:1fr}.row{grid-template-columns:1fr}.visual-card{transform:none}.whatsapp{right:10px;bottom:10px;min-height:44px;font-size:13px}}
-  
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#ffffff">
+<title>Pixaro | Premium Product Image Editing Studio</title>
+<meta name="description" content="Pixaro transforms mobile product photos and catalog images into clean PNG/JPG visuals, premium retouching, realistic depth, e-commerce-ready images and creative design assets.">
+<link rel="icon" href="assets/web/logo.webp">
+<style>
+:root{--bg:#0a0820;--ink:#f3f1ff;--muted:#b9b4d9;--violet:#8b6bff;--pink:#ff5fa2;--cyan:#2fe3d0;--gold:#f4cf6b;
+  --grad:linear-gradient(120deg,#8b6bff,#ff5fa2 52%,#ffb36b);
+  --glass:linear-gradient(145deg,rgba(255,255,255,.12),rgba(255,255,255,.035) 55%,rgba(255,255,255,.07));
+  --rim:inset 0 1px 0 rgba(255,255,255,.28),inset 0 -1px 0 rgba(255,255,255,.07),0 24px 50px -28px rgba(0,0,0,.8)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:96px}
+body{margin:0;font-family:Inter,"Segoe UI",system-ui,Arial,sans-serif;color:var(--ink);background:var(--bg);overflow-x:hidden;line-height:1.6}
+a{color:inherit;text-decoration:none}img,video{max-width:100%;display:block}
+h1,h2,h3,p{margin:0}p{color:var(--muted)}
+h1{font-size:clamp(38px,5.6vw,74px);line-height:1.02;letter-spacing:-.045em;margin:20px 0}
+h2{font-size:clamp(30px,4.2vw,52px);line-height:1.08;letter-spacing:-.035em;margin:14px 0}
+h3{font-size:20px;line-height:1.3;letter-spacing:-.015em;margin-bottom:8px}
+.wrap{width:min(1180px,calc(100% - 32px));margin:auto}
+section{padding:84px 0}
 
-/* Upgrade: premium 3D Pixaro logo placement + shine effects */
-.brand{gap:0; perspective:900px; min-width:230px;}
-.brand img{
-  width:178px !important;
-  height:auto !important;
-  max-height:66px !important;
-  object-fit:contain !important;
-  border-radius:0 !important;
-  background:transparent !important;
-  border:0 !important;
-  box-shadow:none !important;
-  filter:drop-shadow(0 10px 16px rgba(15,23,42,.20)) drop-shadow(0 0 10px rgba(199,154,43,.24));
-  transform:translateZ(0) rotateX(0deg);
-  transition:transform .35s ease, filter .35s ease;
+.aurora{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
+.aurora i{position:absolute;width:80vmax;height:80vmax;border-radius:50%;animation:drift 20s ease-in-out infinite alternate}
+.aurora i:nth-child(1){left:-35vmax;top:-35vmax;background:radial-gradient(closest-side,rgba(244,204,96,.42),transparent)}
+.aurora i:nth-child(2){right:-38vmax;top:-10vmax;background:radial-gradient(closest-side,rgba(232,184,68,.28),transparent);animation-duration:26s;animation-delay:-8s}
+.aurora i:nth-child(3){left:10vmax;bottom:-50vmax;background:radial-gradient(closest-side,rgba(255,226,150,.45),transparent);animation-duration:31s;animation-delay:-14s}
+@keyframes drift{to{transform:translate3d(12vmax,8vmax,0) scale(1.15)}}
+#bg{position:absolute;inset:0;width:100%;height:100%}
+.progress{position:fixed;left:0;top:0;height:3px;width:100%;background:var(--grad);transform-origin:0 50%;transform:scaleX(0);z-index:100}
+
+/* glass: real blur only on a few large panels; tiles fake it so scrolling stays smooth */
+.glass{background:var(--glass);border:1px solid rgba(255,255,255,.14);box-shadow:var(--rim);-webkit-backdrop-filter:blur(20px) saturate(160%);backdrop-filter:blur(20px) saturate(160%)}
+.tile{background:var(--glass);border:1px solid rgba(255,255,255,.13);box-shadow:var(--rim);border-radius:24px;position:relative;isolation:isolate}
+.tile:before{content:"";position:absolute;inset:0;border-radius:inherit;z-index:-1;opacity:0;transition:opacity .3s;background:radial-gradient(260px circle at var(--x,50%) var(--y,0%),rgba(160,130,255,.30),transparent 70%)}
+.tile:hover:before{opacity:1}
+
+header{position:sticky;top:10px;z-index:80}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-top:10px;padding:10px 12px 10px 20px;border-radius:999px;background-color:rgba(14,11,40,.55)}
+.nav>a img{width:128px;height:auto}
+.menu{display:flex;gap:4px}
+.menu a{font-size:14px;font-weight:600;padding:8px 14px;border-radius:999px;color:var(--muted);transition:background .2s,color .2s}
+.menu a:hover,.menu a.on{color:#fff;background:rgba(255,255,255,.11)}
+.burger{display:none;width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.07);color:#fff;font-size:20px;cursor:pointer}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 24px;border-radius:999px;border:1px solid transparent;font:700 15px/1.2 inherit;font-family:inherit;color:#fff;cursor:pointer;position:relative;overflow:hidden;text-align:center;transition:transform .25s}
+.btn:after{content:"";position:absolute;top:0;bottom:0;width:40%;left:0;transform:translateX(-160%) skewX(-18deg);background:linear-gradient(90deg,transparent,rgba(255,255,255,.4),transparent);transition:transform .6s}
+.btn:hover{transform:translateY(-3px)}.btn:hover:after{transform:translateX(360%) skewX(-18deg)}
+.grad{background:var(--grad);color:#150a2e}
+.ghost{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.24)}
+.sm{min-height:42px;padding:0 16px;font-size:13px}
+
+.eyebrow{display:inline-flex;align-items:center;gap:8px;padding:7px 14px;border-radius:999px;border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.06);font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--cyan)}
+.shine{background:linear-gradient(100deg,#b9a3ff,#ff7fb5,#ffc07a,#4cf0dd,#b9a3ff);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 9s linear infinite}
+@keyframes shine{to{background-position:-250% 0}}
+.head{max-width:760px;margin-bottom:34px}
+
+.hero{padding:44px 0 56px}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+.hero-grid>*{min-width:0}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.stats{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.stats div{padding:12px 20px;flex:1 1 130px}
+.stats b{display:block;font-size:24px;color:var(--gold)}.stats span{font-size:12px;color:var(--muted)}
+
+.stage{position:relative;width:100%;max-width:500px;justify-self:end}
+.compare{--p:50%;position:relative;border-radius:26px;overflow:hidden;background:#fff;aspect-ratio:1;user-select:none}
+.compare img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+.compare .before{-webkit-clip-path:inset(0 calc(100% - var(--p)) 0 0);clip-path:inset(0 calc(100% - var(--p)) 0 0);background:#fff}
+.compare .line{position:absolute;top:0;bottom:0;left:var(--p);width:3px;margin-left:-1.5px;background:var(--grad);pointer-events:none}
+.compare .line:after{content:"⇆";position:absolute;top:50%;left:50%;translate:-50% -50%;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:var(--grad);color:#150a2e;font-weight:800;box-shadow:0 6px 20px rgba(0,0,0,.35)}
+.compare input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize;touch-action:pan-y}
+.compare:focus-within{outline:3px solid var(--cyan)}
+.tag{position:absolute;top:14px;padding:6px 12px;border-radius:999px;font-size:11px;font-weight:800;letter-spacing:.1em;color:#fff;pointer-events:none}
+.tag.b{left:14px;background:#e0395f}.tag.a{right:14px;background:#0c9e8c}
+.frame3d{padding:14px;border-radius:38px}
+.switch{display:flex;gap:8px;justify-content:center;padding-top:12px}
+.chip-btn{font:600 13px inherit;font-family:inherit;color:var(--muted);padding:9px 18px;border-radius:999px;border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.05);cursor:pointer;transition:background .2s,color .2s}
+.chip-btn[aria-pressed=true]{background:var(--grad);color:#150a2e;border-color:transparent}
+.float{position:absolute;z-index:3;padding:10px 16px;border-radius:16px;font-size:13px;font-weight:700;background-color:rgba(20,14,52,.78);border:1px solid rgba(255,255,255,.2);box-shadow:var(--rim);animation:bob 5s ease-in-out infinite;pointer-events:none}
+.float.f1{left:-18px;bottom:100px}.float.f2{right:-14px;top:70px;animation-delay:-2.5s}
+@keyframes bob{50%{transform:translateY(-12px)}}
+
+.marquee{overflow:hidden;padding:18px 0;border-block:1px solid rgba(255,255,255,.1);background:rgba(255,255,255,.03)}
+.marquee div{display:flex;width:max-content;animation:slide 34s linear infinite}
+.marquee span{white-space:nowrap;padding-right:44px;font-size:clamp(18px,2.4vw,26px);font-weight:800;letter-spacing:-.02em;color:rgba(255,255,255,.62)}
+.marquee span:after{content:"✦";margin-left:44px;color:var(--pink)}
+@keyframes slide{to{transform:translateX(-50%)}}
+
+.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.g4{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;list-style:none;margin:0;padding:0}
+.card{padding:26px;transition:transform .3s,border-color .3s}
+.card:hover,.sol:hover{transform:translateY(-6px);border-color:rgba(185,163,255,.55)}
+.card p,.sol p{font-size:14px}
+.icon{display:grid;place-items:center;width:58px;height:58px;border-radius:18px;margin-bottom:18px;font-size:27px;background:linear-gradient(135deg,rgba(139,107,255,.38),rgba(47,227,208,.18));border:1px solid rgba(255,255,255,.18)}
+.num{display:inline-block;font-size:34px;font-weight:900;margin-bottom:8px;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+.sols{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.sol{display:flex;flex-direction:column;padding:22px;transition:transform .3s,border-color .3s}
+.sol[hidden]{display:none}
+.sol p{flex:1;margin-bottom:18px}
+.sol-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}
+.emoji{font-size:30px}
+.badge{display:inline-flex;align-items:center;gap:7px;padding:5px 11px;border-radius:999px;font-size:10px;font-weight:800;letter-spacing:.09em;text-transform:uppercase;border:1px solid rgba(255,255,255,.2);color:var(--muted)}
+.badge.live{color:var(--cyan);border-color:rgba(47,227,208,.4);background:rgba(47,227,208,.1)}
+.badge i{width:7px;height:7px;border-radius:50%;background:var(--cyan);animation:pulse 1.8s ease-in-out infinite}
+@keyframes pulse{50%{opacity:.25}}
+.sol-actions{display:flex;flex-wrap:wrap;gap:8px}
+
+.panel{padding:40px;border-radius:34px;background:var(--glass);border:1px solid rgba(255,255,255,.14);box-shadow:var(--rim)}
+.note{display:flex;align-items:center;justify-content:space-between;gap:24px;margin-top:24px;padding:28px 32px}
+.logos{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.logos div{background:#fff;border-radius:22px;height:170px;display:grid;place-items:center;padding:16px}
+.logos img{max-height:138px;width:auto;object-fit:contain}
+
+.video-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:34px;align-items:center}
+.video-grid>*{min-width:0}
+.video-grid video{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:24px;background:#000}
+
+.proof{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.shot{display:block;border-radius:20px;overflow:hidden;border:1px solid rgba(255,255,255,.16);box-shadow:var(--rim);background:#fff;transition:transform .35s}
+.shot:hover{transform:translateY(-8px) scale(1.015)}
+.shot img{width:100%;height:auto;aspect-ratio:703/993;object-fit:cover}
+
+.cta{display:flex;align-items:center;justify-content:space-between;gap:28px;background:linear-gradient(130deg,rgba(139,107,255,.42),rgba(255,95,162,.28) 55%,rgba(47,227,208,.22))}
+.cta p{color:#e6e2ff}
+.contact{display:grid;grid-template-columns:.85fr 1.15fr;gap:18px}
+.contact .panel{padding:30px}
+.info{display:grid;gap:12px;margin-top:20px}
+.info div{padding:14px 18px;border-radius:18px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);font-size:14px}
+.info b{display:block;color:var(--gold)}
+form{display:grid;gap:12px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+input:not([type=range]),select,textarea{width:100%;min-width:0;padding:15px 16px;border-radius:16px;border:1px solid rgba(255,255,255,.18);background:rgba(8,6,28,.55);color:#fff;font:15px inherit;font-family:inherit;outline:none}
+input:focus,select:focus,textarea:focus{border-color:var(--violet);box-shadow:0 0 0 4px rgba(139,107,255,.25)}
+option{background:#151038}textarea{min-height:120px;resize:vertical}
+
+footer{padding:30px 0 100px}
+.foot{display:grid;grid-template-columns:1.3fr .8fr .8fr;gap:28px}
+.foot img{width:190px;margin-bottom:16px}
+.foot nav{display:grid;gap:6px;align-content:start;color:var(--muted);font-size:14px}
+.foot nav a:hover{color:#fff}
+.copy{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.12);padding-top:18px;font-size:13px;color:var(--muted)}
+.wa{position:fixed;right:18px;bottom:18px;z-index:90;display:flex;align-items:center;gap:9px;padding:14px 20px;border-radius:999px;background:#1faa53;color:#fff;font-weight:800;font-size:14px;box-shadow:0 12px 30px rgba(31,170,83,.45)}
+.wa:before{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid #38d977;animation:ring 2.2s ease-out infinite}
+@keyframes ring{to{transform:scale(1.18,1.45);opacity:0}}
+
+/* scroll reveal (only when JS runs) */
+.js .reveal{opacity:0;translate:0 28px;transition:opacity .6s,translate .6s cubic-bezier(.2,.7,.2,1),transform .3s,border-color .3s}
+.js .reveal.in{opacity:1;translate:0 0}
+.off,.off *{animation-play-state:paused!important}
+
+@media(max-width:1000px){
+  .hero-grid,.video-grid,.contact{grid-template-columns:1fr}
+  .stage{justify-self:center}
+  .g3,.sols,.g4,.proof,.logos{grid-template-columns:repeat(2,1fr)}
+  .foot{grid-template-columns:1fr 1fr}
+  .menu{position:absolute;left:0;right:0;top:calc(100% + 8px);display:none;flex-direction:column;padding:12px;border-radius:24px;background:rgba(18,13,48,.97);border:1px solid rgba(255,255,255,.16)}
+  .menu.open{display:flex}
+  .burger{display:block}.nav{position:relative}.nav>.btn{margin-left:auto}
 }
-.brand:hover img{transform:translateY(-2px) rotateX(5deg) rotateY(-5deg) scale(1.04);filter:drop-shadow(0 16px 22px rgba(15,23,42,.24)) drop-shadow(0 0 18px rgba(199,154,43,.34));}
-.brand div{display:none !important;}
-.logo-shine-3d{position:relative;display:inline-flex;align-items:center;justify-content:center;overflow:hidden;isolation:isolate;perspective:1000px;}
-.logo-shine-3d::before{content:"";position:absolute;inset:-35%;z-index:3;background:linear-gradient(115deg,transparent 35%,rgba(255,255,255,.82) 47%,rgba(242,210,121,.46) 52%,transparent 64%);transform:translateX(-115%) rotate(8deg);animation:logoShineMove 3.2s ease-in-out infinite;pointer-events:none;mix-blend-mode:screen;}
-@keyframes logoShineMove{0%,32%{transform:translateX(-120%) rotate(8deg);opacity:0}45%{opacity:.95}70%,100%{transform:translateX(120%) rotate(8deg);opacity:0}}
-.footer-logo-link{width:248px;max-width:100%;min-height:82px;padding:14px 18px;border-radius:24px;background:linear-gradient(145deg,rgba(255,255,255,.08),rgba(255,255,255,.025));border:1px solid rgba(242,210,121,.28);box-shadow:inset 0 1px 0 rgba(255,255,255,.08),0 18px 38px rgba(0,0,0,.28);transform-style:preserve-3d;transition:transform .35s ease, box-shadow .35s ease, border-color .35s ease;}
-.footer-logo-link:hover{transform:translateY(-6px) rotateX(7deg) rotateY(-7deg) scale(1.025);border-color:rgba(242,210,121,.62);box-shadow:inset 0 1px 0 rgba(255,255,255,.12),0 26px 52px rgba(0,0,0,.36),0 0 30px rgba(199,154,43,.16);}
-.footer-logo-link img{width:100%;height:auto;object-fit:contain;filter:drop-shadow(0 12px 22px rgba(0,0,0,.45)) drop-shadow(0 0 14px rgba(242,210,121,.30));transform:translateZ(22px);}
-.footer-doc-logo-wrap{margin-top:14px;}
-@media(max-width:720px){.brand{min-width:150px}.brand img{width:142px !important;max-height:52px !important}.footer-logo-link{width:220px}}
+@media(max-width:640px){
+  section{padding:56px 0}.hero{padding:40px 0}
+  .g3,.sols,.g4,.two,.foot{grid-template-columns:1fr}
+  .proof,.logos{gap:10px}.logos div{height:120px}.logos img{max-height:96px}
+  .panel{padding:22px}.note,.cta{flex-direction:column;align-items:flex-start}
+  .nav{padding-left:16px}.nav>a img{width:104px}.nav>.btn{display:none}.burger{margin-left:auto}
+  .actions .btn{width:100%}
+  .float{display:none}
+  .stats div{padding:12px 14px;flex-basis:90px}.stats b{font-size:18px}
+  .wa{right:12px;bottom:12px;padding:11px 16px;font-size:13px}
+  .glass{-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*:before,*:after{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}.js .reveal{opacity:1;translate:none}
+}
 
-  
-    .price-download-panel{width:100%;margin:22px auto 0;padding:18px 24px;border-radius:22px;background:linear-gradient(135deg,#fff,#fff7e8);border:1px solid rgba(199,154,43,.18);box-shadow:0 12px 30px rgba(15,23,42,.08);display:flex;justify-content:space-between;align-items:center;gap:22px;overflow:hidden;position:relative}
-    .price-download-panel:before{content:"";position:absolute;inset:auto -14% -70% 45%;height:150%;background:radial-gradient(circle,rgba(242,210,121,.24),transparent 62%);pointer-events:none}
-    .price-download-panel>*{position:relative;z-index:2}.price-content{flex:1;min-width:0}.price-content h3{margin:0 0 6px;font-size:24px;letter-spacing:-.03em}.price-content p{margin:0;color:var(--muted);line-height:1.55}.download-link{display:inline-flex;margin-top:8px;color:var(--gold);font-weight:950;text-decoration:none}.download-link:hover{text-decoration:underline}.price-download-preview{display:flex;align-items:center;gap:14px;flex-shrink:0}.price-download-preview img{width:68px;height:auto;border-radius:10px;background:#fff;border:1px solid rgba(199,154,43,.22);box-shadow:0 10px 24px rgba(15,23,42,.12);transition:.3s}.price-download-preview:hover img{transform:translateY(-3px) rotateY(-7deg);box-shadow:0 16px 34px rgba(15,23,42,.16)}.price-download-preview .btn{min-height:48px;padding:0 22px;font-size:15px}
-    @media(max-width:720px){.price-download-panel{flex-direction:column;align-items:flex-start;padding:18px}.price-download-preview{width:100%;justify-content:space-between}.price-download-preview .btn{width:100%;padding:0 16px}.price-download-preview img{width:62px}}
+/* ===== white + gold ===== */
+:root{--bg:#fffdf8;--ink:#1d1810;--muted:#5f574a;--gold:#9a6f0c;
+  --grad:linear-gradient(120deg,#a87911,#e9c35a 35%,#fff0b8 50%,#d9a82f 68%,#a87911);
+  --glass:linear-gradient(145deg,rgba(255,255,255,.94),rgba(255,251,240,.80) 55%,rgba(255,255,255,.90));
+  --rim:inset 0 1px 0 #fff,0 18px 40px -24px rgba(120,86,8,.45)}
+.glass,.tile,.panel,.shot,.logos div{border:1px solid rgba(191,146,38,.30)}
+.tile:before{background:radial-gradient(260px circle at var(--x,50%) var(--y,0%),rgba(240,196,70,.28),transparent 70%)}
+.card:hover,.sol:hover{border-color:#cf9f2c}
+.nav{background-color:rgba(255,255,255,.72)}
+.menu a:hover,.menu a.on{color:#6b4c04;background:rgba(226,184,70,.20)}
+.burger{color:var(--ink);background:#fff;border-color:rgba(191,146,38,.4)}
+.btn,.grad{color:#231a02}
+.grad{box-shadow:0 10px 24px -12px rgba(160,116,10,.8),inset 0 1px 0 rgba(255,255,255,.6)}
+.btn:after{background:linear-gradient(90deg,transparent,rgba(255,255,255,.75),transparent)}
+.ghost{background:#fff;border-color:rgba(191,146,38,.5)}
+.eyebrow{color:#80590a;background:rgba(226,184,70,.14);border-color:rgba(191,146,38,.35)}
+.shine{background-image:linear-gradient(100deg,#7a5608,#b8891c,#d2a22c,#9c7112,#7a5608)}
+.icon{background:linear-gradient(135deg,#fff3c9,#f3d57e);border-color:rgba(191,146,38,.35)}
+.num{background-image:linear-gradient(135deg,#8a620a,#dcae35)}
+.marquee{background:linear-gradient(90deg,#b8891c,#e8c45e,#b8891c);border:0}
+.marquee span{color:#231a02}.marquee span:after{color:#fff}
+.badge{border-color:rgba(95,87,74,.3)}
+.badge.live{color:#0f6b3c;border-color:rgba(20,140,80,.35);background:rgba(20,140,80,.08)}.badge.live i{background:#16a35a}
+.chip-btn{color:var(--muted);background:#fff;border-color:rgba(191,146,38,.4)}
+.chip-btn[aria-pressed=true]{color:#231a02;font-weight:700}
+.compare:focus-within{outline-color:#b8891c}.compare{border:1px solid rgba(191,146,38,.25)}
+.tag.b{background:#4a4336}.tag.a{background:#8a620a}
+.float{background-color:rgba(255,255,255,.95);border-color:rgba(191,146,38,.45)}
+.cta{background:linear-gradient(130deg,#fff6d6,#f6dc92 55%,#fff2c4)}.cta p{color:#4a3c16}
+.info div{background:#fffbef;border-color:rgba(191,146,38,.28)}
+input:not([type=range]),select,textarea{background:#fff;color:var(--ink);border-color:rgba(191,146,38,.4)}
+input:focus,select:focus,textarea:focus{border-color:#b8891c;box-shadow:0 0 0 4px rgba(226,184,70,.25)}
+option{background:#fff}
+.foot nav a:hover{color:#8a620a}.copy{border-color:rgba(191,146,38,.28)}
 
+/* ===== 3D logo: stacked copies give the thickness ===== */
+.logo3d{perspective:900px;width:min(370px,100%);margin-bottom:18px}
+.logo3d .spin{position:relative;transform-style:preserve-3d;transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));aspect-ratio:var(--ar,3.5)}
+.logo3d img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+.logo3d .side{filter:brightness(.55) saturate(1.2)}
+.nav>a{perspective:500px}.nav>a img{transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));filter:drop-shadow(0 2px 1px rgba(90,62,0,.35))}
 
-/* Digital services showcase */
-.solutions-toolbar{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;margin-bottom:28px}
-.solutions-toolbar .section-head{margin-bottom:0}
-.solutions-count{flex:0 0 auto;padding:12px 16px;border-radius:18px;background:#fff;border:1px solid var(--line);box-shadow:var(--shadow2);font-size:13px;font-weight:900;color:var(--slate)}
-.solutions-count b{display:block;font-size:25px;color:var(--gold);line-height:1;margin-bottom:5px}
-.solutions-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.solution-card{display:flex;flex-direction:column;min-height:100%;padding:24px;background:rgba(255,255,255,.90);border:1px solid var(--line);border-radius:26px;box-shadow:var(--shadow2);position:relative;overflow:hidden;transition:.32s ease}
-.solution-card:before{content:"";position:absolute;width:150px;height:150px;border-radius:50%;right:-68px;top:-72px;background:radial-gradient(circle,rgba(242,210,121,.30),transparent 68%);pointer-events:none}
-.solution-card:hover{transform:translateY(-7px);box-shadow:var(--shadow);border-color:rgba(199,154,43,.34)}
-.solution-top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:16px;position:relative;z-index:2}
-.solution-number{display:grid;place-items:center;width:45px;height:45px;border-radius:15px;background:linear-gradient(135deg,var(--gold3),var(--gold));font-weight:1000;color:#1f2937;box-shadow:0 10px 24px rgba(199,154,43,.22)}
-.solution-badge{display:inline-flex;align-items:center;gap:7px;padding:7px 10px;border-radius:999px;background:#f8fafc;border:1px solid var(--line);font-size:10px;font-weight:950;letter-spacing:.08em;text-transform:uppercase;color:#64748b}
-.solution-badge.live{background:rgba(22,163,74,.08);border-color:rgba(22,163,74,.20);color:#15803d}
-.solution-card h3{font-size:21px;line-height:1.22;margin-bottom:10px}
-.solution-card p{font-size:14px;line-height:1.65;margin-bottom:20px;flex:1}
-.solution-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:auto;position:relative;z-index:2}
-.solution-actions .btn{min-height:43px;padding:0 16px;font-size:12px}
-.solution-actions .btn-demo{background:var(--dark);color:#fff}
-.solution-actions .btn-enquire{background:#fff;color:var(--ink);border-color:var(--line)}
-.solutions-note{margin-top:22px;padding:20px 22px;border-radius:22px;background:linear-gradient(135deg,#0f172a,#1e293b);color:#fff;display:flex;align-items:center;justify-content:space-between;gap:18px;box-shadow:var(--shadow2)}
-.solutions-note p{margin:0;color:#cbd5e1;font-size:14px}.solutions-note .btn{flex:0 0 auto}
-@media(max-width:1050px){.solutions-grid{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:720px){.solutions-toolbar,.solutions-note{align-items:flex-start;flex-direction:column}.solutions-count{width:100%}.solutions-grid{grid-template-columns:1fr}.solutions-note .btn{width:100%}}
+/* ===== assistant ===== */
+.guide{position:fixed;right:8px;bottom:0;z-index:95;display:flex;flex-direction:column;align-items:flex-end;pointer-events:none}
+.guide>*{pointer-events:auto}
+.girl{width:158px;padding:0;border:0;background:none;cursor:pointer;display:block;filter:drop-shadow(0 8px 12px rgba(80,55,0,.28))}
+.girl svg{display:block;width:100%;height:auto;overflow:visible}
+.girl .head{transform-origin:120px 150px;transform:rotate(var(--tilt,0deg))}
+.girl .pupil{transform:translate(var(--ex,0px),var(--ey,0px))}
+.girl .lids{transform-origin:120px 98px;transform:scaleY(0);animation:blink 4.6s infinite}
+@keyframes blink{0%,93%,100%{transform:scaleY(0)}96%{transform:scaleY(1)}}
+.girl .arm{transform-origin:182px 232px;animation:wave 5s ease-in-out infinite}
+@keyframes wave{0%,55%,100%{transform:rotate(0)}62%,78%{transform:rotate(13deg)}70%,86%{transform:rotate(-8deg)}}
+.hint{margin:0 18px -6px 0;padding:8px 14px;border-radius:16px 16px 4px 16px;background:#231c0c;color:#ffe9a6;font-size:13px;font-weight:700}
+.bubble{width:min(300px,calc(100vw - 24px));max-height:calc(100vh - 290px);overflow:auto;margin-bottom:6px;padding:16px;border-radius:22px;background:#fff;border:1px solid #d9ae45;box-shadow:0 24px 50px -18px rgba(90,62,0,.5);animation:pop .25s ease-out}
+.bubble[hidden]{display:none}
+@keyframes pop{from{opacity:0;transform:translateY(12px) scale(.96)}}
+.bubble p{font-size:13px;margin-bottom:10px;color:var(--ink)}
+.bubble div{display:grid;grid-template-columns:1fr 1fr;gap:7px}
+.bubble a{padding:9px 10px;border-radius:12px;font-size:12.5px;font-weight:700;background:#fff8e3;border:1px solid rgba(191,146,38,.35);transition:background .2s}
+.bubble a:hover{background:#f6dc92}
+.bubble a.wide{grid-column:1/-1;text-align:center;background:#1c8f48;border-color:#1c8f48;color:#fff}
+.guide.open .hint{display:none}
+footer{padding-bottom:150px}
+@media(max-width:640px){.girl{width:92px}.hint{font-size:11px;margin-right:6px}.bubble{max-height:calc(100vh - 210px)}.logo3d{margin-inline:auto}}
+@media(prefers-reduced-motion:reduce){.girl .lids{transform:scaleY(0)}}
 
-  </style>
+/* ===== crystal white + rich gold ===== */
+:root{--bg:#ffffff;--ink:#14110b;--muted:#4a453c;
+  --grad:linear-gradient(120deg,#b8860b,#f2c94c 32%,#fff3bf 50%,#e0a91b 68%,#b8860b);
+  --glass:linear-gradient(145deg,#ffffff,rgba(255,255,255,.86) 55%,#ffffff);
+  --rim:inset 0 1px 0 #fff,0 20px 44px -26px rgba(110,80,6,.5)}
+.glass,.tile,.panel,.shot,.logos div{border-color:rgba(198,150,24,.45)}
+.aurora i{opacity:.55}
+.cta{background:linear-gradient(130deg,#fffaea,#ffe9a3 55%,#fff7da)}
+.info div,.bubble a{background:#fffdf6}.bubble a:hover{background:#ffe9a3}
+.girl{width:210px}
+@media(max-height:700px){.girl{width:160px}}
+.bubble{max-height:calc(100vh - 360px);min-height:180px}
+footer{padding-bottom:190px}
+@media(max-width:1000px){.girl{width:150px}}
+@media(max-width:640px){.girl{width:104px}.bubble{max-height:calc(100vh - 220px)}}
+
+/* ===== v3: light gold + white ===== */
+:root{--ink:#2a2418;--muted:#5d5647;--gold:#8f6d1d;
+  --grad:linear-gradient(120deg,#d9b662,#f5dfa0 32%,#fffaE6 50%,#ecd085 68%,#d9b662);
+  --rim:inset 0 1px 0 #fff,0 18px 40px -28px rgba(150,118,40,.45)}
+.glass,.tile,.panel,.shot,.logos div{border-color:rgba(214,180,98,.45)}
+.grad{box-shadow:0 10px 22px -14px rgba(170,132,36,.8),inset 0 1px 0 #fff}
+.marquee{background:linear-gradient(90deg,#f1dc9c,#fff6d8,#f1dc9c)}.marquee span{color:#6e5415}.marquee span:after{color:#c49c3c}
+.shine{background-image:linear-gradient(100deg,#8f6d1d,#bd9534,#cfa84a,#a58027,#8f6d1d)}
+.num{background-image:linear-gradient(135deg,#9a761f,#d3ad4d)}
+.tag.a{background:#9a761f}
+.aurora i{opacity:.45}
+
+/* ===== scroll cinema ===== */
+.cine{height:260vh;padding:0}
+.cine-pin{position:sticky;top:0;height:100vh;height:100svh;display:flex;align-items:center;overflow:hidden}
+.cine-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.cine-grid>*{min-width:0}
+.cine-screen{--k:0;position:relative;width:min(100%,78vh);aspect-ratio:1;margin:auto;border-radius:34px;overflow:hidden;background:#000;border:6px solid #fff;
+  box-shadow:0 0 0 1px #e3c97f,0 40px 70px -36px rgba(120,90,20,.7);
+  transform:perspective(1200px) translateY(calc((.5 - var(--k))*50px)) rotateY(calc((1 - var(--k))*14deg)) scale(calc(.86 + var(--k)*.14))}
+.cine-screen canvas{display:block;width:100%;height:100%;background:url(assets/web/intro/f01.webp) center/cover}
+.cine-bar{position:absolute;left:0;bottom:0;height:5px;width:100%;background:var(--grad);transform-origin:0 50%;transform:scaleX(var(--k))}
+.cine-tip{margin-top:20px;font-size:13px;font-weight:700;color:var(--gold)}
+
+/* ===== full-body assistant ===== */
+.guide{flex-direction:row;align-items:flex-end;right:6px;bottom:4px;gap:6px}
+.girl{width:auto;height:min(420px,52vh);position:relative}
+.girl svg{height:100%;width:auto}
+.girl .arm{transform-origin:166px 218px}
+.hint{position:absolute;right:4px;bottom:calc(100% + 4px);margin:0;white-space:nowrap}
+.bubble{margin:0 0 40px;max-height:calc(100vh - 140px);min-height:0}
+footer{padding-bottom:110px}
+@media(max-width:1000px){.girl{width:auto;height:300px}
+  .cine{height:230vh}.cine-grid{grid-template-columns:1fr;gap:18px;text-align:center}
+  .cine-screen{width:min(100%,48vh)}.cine-text .actions{justify-content:center;margin-top:14px}.cine-text h2{font-size:28px}.cine-text p{font-size:14px}.cine-tip{margin-top:10px}}
+@media(max-width:640px){.girl{width:auto;height:178px}.bubble{width:calc(100vw - 86px);max-height:calc(100vh - 120px);margin-bottom:10px;padding:12px}.cine-text .actions .btn{width:auto}}
+@media(prefers-reduced-motion:reduce){.cine{height:auto;padding:56px 0}.cine-pin{position:static;height:auto}.cine-screen{transform:none}.cine-tip{display:none}}
+</style>
+<script>document.documentElement.classList.add("js")</script>
 </head>
 <body>
-  <header class="topbar"><div class="container nav"><a class="brand logo-shine-3d" href="#top"><img src="assets/pixaro-logo-wide.png" alt="Pixaro logo"></a><nav class="nav-menu"><a href="#services">Services</a><a href="#digital-solutions">Digital Solutions</a><a href="#proof">Proof</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a></nav><a class="btn btn-primary" href="https://wa.me/919714629596" target="_blank">WhatsApp Demo</a></div></header>
-  <main id="top" class="hero"><div class="container hero-grid"><div><span class="eyebrow">Flat to Fantastic</span><h1>Turn ordinary product photos into <span class="accent">premium selling visuals.</span></h1><p class="lead">Pixaro converts mobile product photos and catalog images into clean PNG/JPG visuals with background removal, crystal-clear retouching, realistic depth, e-commerce finishing and creative design support.</p><div class="hero-actions"><a class="btn btn-primary" href="https://wa.me/919714629596" target="_blank">Send Sample Image</a><a class="btn btn-dark" href="#services">View Services</a><a class="btn btn-light" href="assets/docs/pixaro-services.pdf" target="_blank">Open Service PDF</a></div><div class="stats"><div class="stat"><b>PNG + JPG</b><span>Transparent and clean output</span></div><div class="stat"><b>Fast Demo</b><span>Check sample before bulk order</span></div></div></div><div class="hero-visual"><div class="visual-card"><video src="assets/pixaro-intro.mp4" autoplay muted loop playsinline poster="assets/pixaro.jpg"></video><div class="visual-foot"><img src="assets/pixaro-logo-cutout.png" alt="Pixaro mark"><div><b>No costly camera. No studio setup.</b><p>If your product is clearly visible, Pixaro can create marketplace-ready visuals for ads, catalog, social media and online selling.</p></div></div></div></div></div></main>
-  <section class="section"><div class="container"><div class="section-head"><span class="eyebrow">Business Ready Output</span><h2>Everything from raw image to market-ready presentation.</h2><p>Use mobile phone clicks, catalog photos, or existing product images. We clean, enhance and deliver brand-ready output.</p></div><div class="grid-3"><div class="card"><span class="num">01</span><h3>Input Accepted</h3><p>Mobile phone clicks, catalogue photos and existing photo sources accepted.</p></div><div class="card"><span class="num">02</span><h3>Main Results</h3><p>Background removal, clean PNG/JPG output and realistic premium product presentation.</p></div><div class="card"><span class="num">03</span><h3>Low-Cost Startup Offer</h3><p>Small to big businesses can upgrade product visuals without a studio budget.</p></div><div class="card"><span class="num">04</span><h3>Our Strength</h3><p>Studio-quality visuals, transparent PNG, clean JPG, premium lighting and fast delivery.</p></div><div class="card"><span class="num">05</span><h3>What Makes Us Different</h3><p>Professional output at small budget, online-seller focus and brand-matched styling.</p></div><div class="card"><span class="num">06</span><h3>WhatsApp Demo CTA</h3><p>Send one sample image on WhatsApp and check the demo work before bulk order.</p></div></div></div></section>
-  <section class="section" id="services"><div class="container"><div class="section-head"><span class="eyebrow">Our Services</span><h2>Services for product images and business promotion.</h2><p>Pixaro makes your products look clean, sharp, detailed and ready for online listings, catalogs, packaging mockups, posters, social media and advertisements.</p></div><div class="grid-3"><div class="card"><div class="icon">✂️</div><h3>Background Removal</h3><p>Clean edge cutting with transparent PNG output and neat finishing.</p></div><div class="card"><div class="icon">💎</div><h3>Crystal-Clear Retouch</h3><p>Sharpness, color correction, dust cleanup and product clarity improvement.</p></div><div class="card"><div class="icon">🧊</div><h3>Realistic Depth Look</h3><p>Premium lighting, shadows, reflections and clean backgrounds for depth.</p></div><div class="card"><div class="icon">🛒</div><h3>E-Commerce Ready</h3><p>Visual output suitable for Amazon, Flipkart, Meesho, Shopify and ads.</p></div><div class="card"><div class="icon">📦</div><h3>Bulk Catalog Editing</h3><p>Large quantity product cleanup, alignment and consistent formatting.</p></div><div class="card"><div class="icon">🎨</div><h3>Creative Designs</h3><p>Landing pages, informative websites, digital wishing cards, celebration cards and scheme-offer product designs.</p></div></div></div></section>
+<div class="aurora" aria-hidden="true"><i></i><i></i><i></i><canvas id="bg"></canvas></div>
+<div class="progress" aria-hidden="true"></div>
 
-  <section class="section" id="digital-solutions"><div class="container">
-    <div class="solutions-toolbar">
-      <div class="section-head"><span class="eyebrow">Digital Business Solutions</span><h2>Websites, automation, design and live online tools for growing businesses.</h2><p>Explore our complete service range. Open available demos instantly, or contact us for a customized sample, quotation and solution based on your exact requirement.</p></div>
-      <div class="solutions-count"><b>21</b>Services & Solutions</div>
+<header><div class="wrap nav glass">
+  <a href="#top"><img src="assets/web/logo.webp" alt="Pixaro – Flat to Fantastic" width="520" height="150" style="height:auto"></a>
+  <nav class="menu" id="menu"><a href="#services">Services</a><a href="#digital-solutions">Digital Solutions</a><a href="#proof">Proof</a><a href="#process">Process</a><a href="#contact">Contact</a></nav>
+  <a class="btn grad sm" href="https://wa.me/919714629596" target="_blank" rel="noopener">WhatsApp Demo</a>
+  <button class="burger" aria-label="Menu" aria-expanded="false" aria-controls="menu">☰</button>
+</div></header>
+
+<main id="top">
+<section class="hero"><div class="wrap hero-grid">
+  <div>
+    <div class="logo3d" role="img" aria-label="Pixaro – Flat to Fantastic" style="--ar:3.725"><div class="spin"></div></div>
+    <span class="eyebrow">✦ Flat to Fantastic</span>
+    <h1>Turn ordinary product photos into <span class="shine">premium selling visuals.</span></h1>
+    <p style="font-size:17px;max-width:600px">Pixaro converts mobile product photos and catalog images into clean PNG/JPG visuals with background removal, crystal-clear retouching, realistic depth, e-commerce finishing and creative design support.</p>
+    <div class="actions">
+      <a class="btn grad" href="https://wa.me/919714629596" target="_blank" rel="noopener">Send Sample Image</a>
+      <a class="btn ghost" href="#services">View Services</a>
+      <a class="btn ghost" href="assets/docs/pixaro-services.pdf" target="_blank">Service PDF</a>
     </div>
-    <div class="solutions-grid"><article class="solution-card"><div class="solution-top"><span class="solution-number">01</span><span class="solution-badge live">● Live Demo</span></div><h3>🌐 Small Business Website</h3><p>A professional, mobile-friendly website for small businesses to present company details, services, products and contact information online.</p><div class="solution-actions"><a class="btn btn-demo" href="https://rajagencies.info/" target="_blank" rel="noopener">Open Live Demo ↗</a><a class="btn btn-enquire" href="https://wa.me/919714629596?text=Hello%20Pixaro%2C%20I%20want%20details/demo%20for%3A%20Small%20Business%20Website" target="_blank" rel="noopener">Ask on WhatsApp</a></div></article><article class="solution-card"><div class="solution-top"><span class="solution-number">02</span><span class="solution-badge">Custom Service</span></div><h3>🧊 Product Image Enhancement with 3D Look</h3><p>Enhance catalog photos, mobile clicks or customer-shared images with better clarity, clean finishing, depth, lighting and a premium 3D-style presentation.</p><div class="solution-actions"><a class="btn btn-primary" href="https://wa.me/919714629596?text=Hello%20Pixaro%2C%20I%20want%20details/demo%20for%3A%20Product%20Image%20Enhancement%20with%203D%20Look" target="_blank" rel="noopener">Request Sample / Quote</a></div></article><article class="solution-card"><div class="solution-top"><span class="solution-number">03</span><span class="solution-badge live">● Live Demo</span></div><h3>🖥️ Landing Page / Informative Website</h3><p>A focused one-page website for product information, campaigns, services, lead generation or business presentation with clear call-to-action buttons.</p><div class="solution-actions"><a class="btn btn-demo" href="https://pxpixaro.github.io/OzoneLeaf-soil/" target="_blank" rel="noopener">Open Live Demo ↗</a><a class="btn btn-enquire" href="https://wa.me/919714629596?text=Hello%20Pixaro%2C%20I%20want%20details/demo%20for%3A%20Landing%20Page%20/%20Informative%20Website" target="_blank" rel="noopener">Ask on WhatsApp</a></div></article><article class="solution-card"><div class="solution-top"><span class="solution-number">04</span><span class="solution-badge live">● Live Demo</span></div><h3>📚 Digital Product Catalog</h3><p>An online catalog that displays product ranges, images and details in an easy-to-share website format for customers and sales teams.</p><div class="solution-actions"><a class="btn btn-demo" href="https://pxpixaro.github.io/RAJAGENCIESCATALOGHUB/" target="_blank" rel="noopener">Open Live Demo ↗</a><a class="btn btn-enquire" href="https://wa.me/919714629596?text=Hello%20Pixaro%2C%20I%20want%20details/demo%20for%3A%20Digital%20Product%20Catalog" target="_blank" rel="noopener">Ask on WhatsApp</a></div></article><article class="solution-card"><div class="solution-top"><span class="solution-number">05</span><span class="solution-badge live">● Live Demo</span></div><h3>🛍️ Advanced Online Product Catalog</h3><p>A richer online catalog experience with organized products, categories, modern presentation and customer-friendly browsing.</p><div class="solution-actions"><a class="btn btn-demo" href="https://pxpixaro.github.io/DrihaEnterprise/" target="_blank" rel="noopener">Open Live Demo ↗</a><a class="btn btn-enquire" href="https://wa.me/919714629596?text=Hello%20Pixaro%2C%20I%20want%20details/demo%20for%3A%20Advanced%20Online%20Product%20Catalog" target="_blank" rel="noopener">Ask on WhatsApp</a></div></article><article class="solution-card"><div class="solution-top"><span class="solution-number">06</span><span class="solution-badge">Custom Service</span></div><h3>✨ Logo Creation</h3><p>Custom logo design for businesses, brands, shops, products and new ventures, prepared for digital use, print and social media.</p><div class="solution-actions"><a class="btn btn-primary" href="https://wa.me/919714629596?text=Hello%20Pixaro%2C%20I%20want%20details/demo%20for%3A%20Logo%20Creation" target="_blank" rel="noopener">Request Sample / Quote</a></div></article><article class="solution-card"><div class="solution-top"><span class="solution-number">07</span><span class="solution-badge live">● Live Demo</span></div><h3>🧾 Online Bill Format with Auto Calculation</h3><p>A browser-based bill format that automatically calculates totals and helps create fast, consistent customer bills.</p><div class="solution-actions"><a class="btn btn-demo" href="https://pxpixaro.github.io/PIXAROBILLFORMATE/" target="_blank" rel="noopener">Open Live Demo ↗</a><a class="btn btn-enquire" href="https://wa.me/919714629596?text=Hello%20Pixaro%2C%20I%20want%20details/demo%20for%3A%20Online%20Bill%20Format%20with%20Auto%20Calculation" target="_blank" rel="noopener">Ask on WhatsApp</a></div></article><article class="solution-card"><div class="solution-top"><span class="solution-number">08</span><span class="solution-badge live">● Live Demo</span></div><h3>🎂 Advanced Birthday Wishing Motion Template</h3><p>A personalized birthday wishing link with motion effects that can remain active for three days and then expire as required.</p><div class="solution-actions"><a class="btn btn-demo" href="https://pxpixaro.github.io/MODERWISHING/" target="_blank" rel="noopener">Open Live Demo ↗</a><a class="btn btn-enquire" href="https://wa.me/919714629596?text=Hello%20Pixaro%2C%20I%20want%20details/demo%20for%3A%20Advanced%20Birthday%20Wishing%20Motion%20Template" target="_blank" rel="noopener">Ask on WhatsApp</a></div></article><article class="solution-card"><div class="solution-top"><span class="solution-number">09</span><span class="solution-badge live">● Live Demo</span></div><h3>🏷️ Product Scheme & Offer Link</h3><p>A customized promotional page for product schemes, special offers, price benefits and sales campaigns based on customer requirements.</p><div class="solution-actions"><a class="btn btn-demo" href="https://pxpixaro.github.io/PLATINUMCOACHFAN/" target="_blank" rel="noopener">Open Live Demo ↗</a><a class="btn btn-enquire" href="https://wa.me/919714629596?text=Hello%20Pixaro%2C%20I%20want%20details/demo%20for%3A%20Product%20Scheme%20%26%20Offer%20Link" target="_blank" rel="noopener">Ask on WhatsApp</a></div></article><article class="solution-card"><div class="solution-top"><span class="solution-number">10</span><span class="solution-badge live">● Live Demo</span></div><h3>🗺️ Salesman Tour Plan – Online Updated Version</h3><p>A shareable online tour-plan system for salesman routes, daily schedules and updates, customized according to business requirements.</p><div class="solution-actions"><a class="btn btn-demo" href="https://pxpixaro.github.io/RajGroupTourDsr/" target="_blank" rel="noopener">Open Live Demo ↗</a><a class="btn btn-enquire" href="https://wa.me/919714629596?text=Hello%20Pixaro%2C%20I%20want%20details/demo%20for%3A%20Salesman%20Tour%20Plan%20%E2%80%93%20Online%20Updated%20Version" target="_blank" rel="noopener">Ask on WhatsApp</a></div></article><article class="solution-card"><div class="solution-top"><span class="solution-number">11</span><span class="solution-badge live">● Live Demo</span></div><h3>🏏 Online Cricket Score Card</h3><p>A digital cricket scorecard with automatic calculations for runs, wickets and other match details for local leagues and tournaments.</p><div class="solution-actions"><a class="btn btn-demo" href="https://pxpixaro.github.io/RPL-RAJ-PREMIER-LEAGUE/" target="_blank" rel="noopener">Open Live Demo ↗</a><a class="btn btn-enquire" href="https://wa.me/919714629596?text=Hello%20Pixaro%2C%20I%20want%20details/demo%20for%3A%20Online%20Cricket%20Score%20Card" target="_blank" rel="noopener">Ask on WhatsApp</a></div></article><article class="solution-card"><div class="solution-top"><span class="solution-number">12</span><span class="solution-badge live">● Live Demo</span></div><h3>📖 Online Live Flipbook</h3><p>Convert brochures, catalogs, profiles or presentations into an interactive page-turning flipbook that can be shared through a link.</p><div class="solution-actions"><a class="btn btn-demo" href="https://pxpixaro.github.io/Flipbook/" target="_blank" rel="noopener">Open Live Demo ↗</a><a class="btn btn-enquire" href="https://wa.me/919714629596?text=Hello%20Pixaro%2C%20I%20want%20details/demo%20for%3A%20Online%20Live%20Flipbook" target="_blank" rel="noopener">Ask on WhatsApp</a></div></article><article class="solution-card"><div class="solution-top"><span class="solution-number">13</span><span class="solution-badge">Custom Service</span></div><h3>▶️ YouTube Thumbnail Design</h3><p>High-impact YouTube thumbnails designed to improve visibility, communicate the video topic clearly and create a consistent channel look.</p><div class="solution-actions"><a class="btn btn-primary" href="https://wa.me/919714629596?text=Hello%20Pixaro%2C%20I%20want%20details/demo%20for%3A%20YouTube%20Thumbnail%20Design" target="_blank" rel="noopener">Request Sample / Quote</a></div></article><article class="solution-card"><div class="solution-top"><span class="solution-number">14</span><span class="solution-badge">Custom Service</span></div><h3>💌 Digital Invitation Card</h3><p>Personalized digital invitation designs for weddings, birthdays, anniversaries, openings and other events in modern shareable formats.</p><div class="solution-actions"><a class="btn btn-primary" href="https://wa.me/919714629596?text=Hello%20Pixaro%2C%20I%20want%20details/demo%20for%3A%20Digital%20Invitation%20Card" target="_blank" rel="noopener">Request Sample / Quote</a></div></article><article class="solution-card"><div class="solution-top"><span class="solution-number">15</span><span class="solution-badge live">● Live Demo</span></div><h3>📄 Online Quotation with Direct PDF</h3><p>Create quotations online, generate a PDF instantly and share the completed quotation directly with customers through WhatsApp.</p><div class="solution-actions"><a class="btn btn-demo" href="https://pxpixaro.github.io/SwaminarayanQT/" target="_blank" rel="noopener">Open Live Demo ↗</a><a class="btn btn-enquire" href="https://wa.me/919714629596?text=Hello%20Pixaro%2C%20I%20want%20details/demo%20for%3A%20Online%20Quotation%20with%20Direct%20PDF" target="_blank" rel="noopener">Ask on WhatsApp</a></div></article><article class="solution-card"><div class="solution-top"><span class="solution-number">16</span><span class="solution-badge live">● Live Demo</span></div><h3>💰 Online Customer Pricebook & Order Sharing</h3><p>A customer-friendly online pricebook where product prices can be updated and orders can be shared as PDF or text through WhatsApp.</p><div class="solution-actions"><a class="btn btn-demo" href="https://pxpixaro.github.io/RAJGROUPPRICEBOOK/" target="_blank" rel="noopener">Open Live Demo ↗</a><a class="btn btn-enquire" href="https://wa.me/919714629596?text=Hello%20Pixaro%2C%20I%20want%20details/demo%20for%3A%20Online%20Customer%20Pricebook%20%26%20Order%20Sharing" target="_blank" rel="noopener">Ask on WhatsApp</a></div></article><article class="solution-card"><div class="solution-top"><span class="solution-number">17</span><span class="solution-badge live">● Live Demo</span></div><h3>🪪 Digital Visiting Card</h3><p>A modern digital visiting card for sharing business identity, contact details and links, with design support for JPG, CDR or PSD formats.</p><div class="solution-actions"><a class="btn btn-demo" href="https://pxpixaro.github.io/DIGITALVISITINGCARD/" target="_blank" rel="noopener">Open Live Demo ↗</a><a class="btn btn-enquire" href="https://wa.me/919714629596?text=Hello%20Pixaro%2C%20I%20want%20details/demo%20for%3A%20Digital%20Visiting%20Card" target="_blank" rel="noopener">Ask on WhatsApp</a></div></article><article class="solution-card"><div class="solution-top"><span class="solution-number">18</span><span class="solution-badge">Custom Service</span></div><h3>⚙️ Advanced Excel VBA Automation</h3><p>Custom Excel VBA code that turns repetitive, time-consuming work into fast automated reports, calculations and business workflows.</p><div class="solution-actions"><a class="btn btn-primary" href="https://wa.me/919714629596?text=Hello%20Pixaro%2C%20I%20want%20details/demo%20for%3A%20Advanced%20Excel%20VBA%20Automation" target="_blank" rel="noopener">Request Sample / Quote</a></div></article><article class="solution-card"><div class="solution-top"><span class="solution-number">19</span><span class="solution-badge">Custom Service</span></div><h3>📘 Brochure Design</h3><p>Professional brochures for products, services, company profiles and promotions, suitable for digital sharing and print use.</p><div class="solution-actions"><a class="btn btn-primary" href="https://wa.me/919714629596?text=Hello%20Pixaro%2C%20I%20want%20details/demo%20for%3A%20Brochure%20Design" target="_blank" rel="noopener">Request Sample / Quote</a></div></article><article class="solution-card"><div class="solution-top"><span class="solution-number">20</span><span class="solution-badge">Custom Service</span></div><h3>📢 Advertisement Poster Design</h3><p>Creative promotional posters for product launches, schemes, events, seasonal campaigns and business advertisements.</p><div class="solution-actions"><a class="btn btn-primary" href="https://wa.me/919714629596?text=Hello%20Pixaro%2C%20I%20want%20details/demo%20for%3A%20Advertisement%20Poster%20Design" target="_blank" rel="noopener">Request Sample / Quote</a></div></article><article class="solution-card"><div class="solution-top"><span class="solution-number">21</span><span class="solution-badge live">● Live Demo</span></div><h3>🏢 Digital Business Details Page</h3><p>A complete online business-details page to present company information, services, contact options and important links in one place.</p><div class="solution-actions"><a class="btn btn-demo" href="https://pxpixaro.github.io/Pixaroisfuture/" target="_blank" rel="noopener">Open Live Demo ↗</a><a class="btn btn-enquire" href="https://wa.me/919714629596?text=Hello%20Pixaro%2C%20I%20want%20details/demo%20for%3A%20Digital%20Business%20Details%20Page" target="_blank" rel="noopener">Ask on WhatsApp</a></div></article></div>
-    <div class="solutions-note"><div><h3>Need a similar solution with your own brand and business rules?</h3><p>Share your idea, sample, Excel format, product list or workflow. We can customize the design, calculations, fields and WhatsApp sharing process.</p></div><a class="btn btn-primary" href="https://wa.me/919714629596?text=Hello%20Pixaro%2C%20I%20want%20a%20custom%20digital%20business%20solution." target="_blank" rel="noopener">Discuss Custom Project</a></div>
-  </div></section>
+    <div class="stats">
+      <div class="tile"><b>PNG + JPG</b><span>Transparent and clean output</span></div>
+      <div class="tile"><b data-count="21">21</b><span>Services &amp; solutions</span></div>
+      <div class="tile"><b data-count="14">14</b><span>Live demos to open</span></div>
+    </div>
+  </div>
+  <div class="stage">
+    <div class="frame3d glass">
+      <div class="compare">
+        <img class="after" src="assets/web/jar-after.webp" alt="Product after Pixaro editing" width="640" height="640">
+        <img class="before" src="assets/web/jar-before.webp" alt="Original product photo before editing" width="640" height="640">
+        <span class="tag b">BEFORE</span><span class="tag a">AFTER</span><span class="line"></span>
+        <input type="range" min="0" max="100" value="50" aria-label="Compare before and after">
+      </div>
+      <div class="switch">
+        <button class="chip-btn" data-pair="jar" aria-pressed="true">Food product</button>
+        <button class="chip-btn" data-pair="part" aria-pressed="false">Auto part</button>
+      </div>
+    </div>
+    <span class="float f1">💎 Crystal-clear retouch</span>
+    <span class="float f2">✂️ Clean background</span>
+  </div>
+</div></section>
 
-  <section class="section"><div class="container dark-band"><div class="section-head"><span class="eyebrow">Brand Assets</span><h2>Logo and sample brand visuals included in this fresh ZIP.</h2><p>The website now uses files directly from your uploaded asset folder, so the project is ready to open locally or upload to hosting.</p></div><div class="logo-row"><div class="logo-tile"><img src="assets/brand1.png" alt="Brand sample 1"></div><div class="logo-tile"><img src="assets/brand2.png" alt="Brand sample 2"></div><div class="logo-tile"><img src="assets/brand3.png" alt="Brand sample 3"></div><div class="logo-tile"><img src="assets/brand4.png" alt="Brand sample 4"></div></div></div></section>
-  <section class="section" id="proof"><div class="container dark-band"><div class="section-head"><span class="eyebrow">Before / After Proof</span><h2>Real project frames connected with assets.</h2><p>This section displays the actual matched frame images from your ZIP. Add or replace images in <b>assets/matched_frames</b> anytime.</p></div><div class="frame-grid"><a class="frame" href="assets/matched_frames/frame_001.jpg" target="_blank"><img src="assets/matched_frames/frame_001.jpg" alt="Product proof frame 1"><b>Proof Frame 01</b></a><a class="frame" href="assets/matched_frames/frame_002.jpg" target="_blank"><img src="assets/matched_frames/frame_002.jpg" alt="Product proof frame 2"><b>Proof Frame 02</b></a></div><div class="hero-actions"><a class="btn btn-primary" href="#contact">Request Demo</a><a class="btn btn-light" href="assets/docs/pixaro-catalog.pdf" target="_blank">Open Catalog PDF</a></div></div></section>
-  <section class="section" id="gallery"><div class="container"><div class="section-head"><span class="eyebrow">Catalog Gallery</span><h2>Clean product catalog preview.</h2><p>Selected catalog images from the uploaded ZIP are added as responsive portfolio cards.</p></div><div class="gallery"><a href="assets/catalog/catalog_01.jpg" target="_blank"><img src="assets/catalog/catalog_01.jpg" alt="Catalog 01"></a><a href="assets/catalog/catalog_02.jpg" target="_blank"><img src="assets/catalog/catalog_02.jpg" alt="Catalog 02"></a><a href="assets/catalog/catalog_03.jpg" target="_blank"><img src="assets/catalog/catalog_03.jpg" alt="Catalog 03"></a><a href="assets/catalog/catalog_04.jpg" target="_blank"><img src="assets/catalog/catalog_04.jpg" alt="Catalog 04"></a><a href="assets/catalog/catalog_05.jpg" target="_blank"><img src="assets/catalog/catalog_05.jpg" alt="Catalog 05"></a><a href="assets/catalog/catalog_06.jpg" target="_blank"><img src="assets/catalog/catalog_06.jpg" alt="Catalog 06"></a><a href="assets/catalog/catalog_07.jpg" target="_blank"><img src="assets/catalog/catalog_07.jpg" alt="Catalog 07"></a><a href="assets/catalog/catalog_08.jpg" target="_blank"><img src="assets/catalog/catalog_08.jpg" alt="Catalog 08"></a></div></div></section>
-  <section class="section" id="process"><div class="container"><div class="section-head"><span class="eyebrow">Process</span><h2>Simple method, professional result.</h2></div><div class="grid-4"><div class="card"><span class="num">1</span><h3>Send Product Photo</h3><p>Send mobile click, catalog image or product photo where the product is clearly visible.</p></div><div class="card"><span class="num">2</span><h3>We Clean & Enhance</h3><p>Background, sharpness, lighting, shadows, alignment and product finishing are improved.</p></div><div class="card"><span class="num">3</span><h3>Get Demo Approval</h3><p>Check one sample output before confirming bulk work or full catalog editing.</p></div><div class="card"><span class="num">4</span><h3>Final Delivery</h3><p>Receive clean JPG and transparent PNG files ready for listing, ads and catalogs.</p></div></div></div></section>
-  <section class="section"><div class="container surface cta"><div><span class="eyebrow">Free Sample Demo</span><h2>Send one product image and check the output first.</h2><p>No need for studio setup. Send a clear product photo and get a professional demo before bulk order.</p></div><a class="btn btn-primary" href="https://wa.me/919714629596" target="_blank">Send Sample Now</a></div></section>
-  <section class="section" id="contact"><div class="container"><div class="section-head"><span class="eyebrow">Contact</span><h2>Let’s upgrade your product visuals.</h2></div><div class="contact-grid"><div class="card"><h3>Pixaro</h3><p>Product image editing and creative design support for sellers, brands, manufacturers and catalog businesses.</p><div class="contact-list"><div class="contact-item"><b>WhatsApp</b><span>Send one sample image for demo.</span></div><div class="contact-item"><b>Output</b><span>Transparent PNG + Clean JPG</span></div><div class="contact-item"><b>Use Case</b><span>Amazon, Flipkart, Meesho, Shopify, catalogs and ads.</span></div></div></div><div class="card"><form class="form"><div class="form-grid"><input placeholder="Your Name" /><input placeholder="Mobile / WhatsApp" /></div><div class="form-grid"><input placeholder="Business / Brand Name" /><select><option>Product Image Editing</option><option>Landing Page</option><option>Informative Website</option><option>Celebration Card</option><option>Wishing Card Digital</option><option>Scheme Offer Products</option><option>Website / Digital Business Solution</option><option>Excel VBA Automation</option><option>Logo / Brochure / Poster Design</option></select></div><textarea placeholder="Tell us your requirement"></textarea><a class="btn btn-dark" href="https://wa.me/919714629596" target="_blank">Continue on WhatsApp</a></form></div></div></div></section>
-  <footer class="footer"><div class="container footer-shell"><div class="footer-grid"><div><h3>Pixaro</h3><p>Professional product image editing, background removal, retouching, realistic depth, PNG/JPG output and creative design services.</p></div><div><h3>Quick Links</h3><p><a href="#services">Services</a><br><a href="#digital-solutions">Digital Solutions</a><br><a href="#proof">Before / After</a><br><a href="#gallery">Gallery</a><br><br><a href="#contact">Contact</a></p></div><div><h3>Documents</h3><p><a href="assets/docs/pixaro-services.pdf" target="_blank">Service PDF</a><br><a href="assets/docs/pixaro-catalog.pdf" target="_blank">Catalog PDF</a><br><a href="assets/PIXARO.pdf" target="_blank">Pixaro PDF</a></p><div class="footer-doc-logo-wrap"><a class="footer-logo-link logo-shine-3d" href="https://wa.me/919714629596" target="_blank" aria-label="Pixaro WhatsApp"><img src="assets/pixaro-logo-wide.png" alt="Pixaro logo"></a></div></div></div><div class="footer-bottom"><span>© 2026 Pixaro. All rights reserved.</span><span>Fresh white + gold professional website package</span></div></div></footer><a class="whatsapp" href="https://wa.me/919714629596" target="_blank">WhatsApp Demo</a>
+<div class="marquee" aria-hidden="true"><div>
+  <span>Background Removal</span><span>Crystal Retouch</span><span>3D Depth Look</span><span>Amazon · Flipkart · Meesho · Shopify</span><span>Websites &amp; Catalogs</span><span>Excel VBA Automation</span>
+  <span>Background Removal</span><span>Crystal Retouch</span><span>3D Depth Look</span><span>Amazon · Flipkart · Meesho · Shopify</span><span>Websites &amp; Catalogs</span><span>Excel VBA Automation</span>
+</div></div>
+
+<section><div class="wrap">
+  <div class="head reveal"><span class="eyebrow">Business Ready Output</span><h2>Everything from raw image to market-ready presentation.</h2><p>Use mobile phone clicks, catalog photos, or existing product images. We clean, enhance and deliver brand-ready output.</p></div>
+  <div class="g3"><div class="tile card reveal"><span class="num">01</span><h3>Input Accepted</h3><p>Mobile phone clicks, catalogue photos and existing photo sources accepted.</p></div><div class="tile card reveal"><span class="num">02</span><h3>Main Results</h3><p>Background removal, clean PNG/JPG output and realistic premium product presentation.</p></div><div class="tile card reveal"><span class="num">03</span><h3>Low-Cost Startup Offer</h3><p>Small to big businesses can upgrade product visuals without a studio budget.</p></div><div class="tile card reveal"><span class="num">04</span><h3>Our Strength</h3><p>Studio-quality visuals, transparent PNG, clean JPG, premium lighting and fast delivery.</p></div><div class="tile card reveal"><span class="num">05</span><h3>What Makes Us Different</h3><p>Professional output at small budget, online-seller focus and brand-matched styling.</p></div><div class="tile card reveal"><span class="num">06</span><h3>WhatsApp Demo</h3><p>Send one sample image on WhatsApp and check the demo work before bulk order.</p></div></div>
+</div></section>
+
+<section id="services"><div class="wrap">
+  <div class="head reveal"><span class="eyebrow">Our Services</span><h2>Services for product images and <span class="shine">business promotion.</span></h2><p>Pixaro makes your products look clean, sharp, detailed and ready for online listings, catalogs, packaging mockups, posters, social media and advertisements.</p></div>
+  <div class="g3"><div class="tile card reveal"><span class="icon">✂️</span><h3>Background Removal</h3><p>Clean edge cutting with transparent PNG output and neat finishing.</p></div><div class="tile card reveal"><span class="icon">💎</span><h3>Crystal-Clear Retouch</h3><p>Sharpness, color correction, dust cleanup and product clarity improvement.</p></div><div class="tile card reveal"><span class="icon">🧊</span><h3>Realistic Depth Look</h3><p>Premium lighting, shadows, reflections and clean backgrounds for depth.</p></div><div class="tile card reveal"><span class="icon">🛒</span><h3>E-Commerce Ready</h3><p>Visual output suitable for Amazon, Flipkart, Meesho, Shopify and ads.</p></div><div class="tile card reveal"><span class="icon">📦</span><h3>Bulk Catalog Editing</h3><p>Large quantity product cleanup, alignment and consistent formatting.</p></div><div class="tile card reveal"><span class="icon">🎨</span><h3>Creative Designs</h3><p>Landing pages, informative websites, digital wishing cards, celebration cards and scheme-offer product designs.</p></div></div>
+</div></section>
+
+<section class="cine" data-frames="61">
+  <div class="cine-pin"><div class="wrap cine-grid">
+    <div class="cine-screen"><canvas width="900" height="900" role="img" aria-label="Pixaro logo animation"></canvas><i class="cine-bar"></i></div>
+    <div class="cine-text"><span class="eyebrow">Watch Pixaro</span><h2>No costly camera.<br><span class="shine">No studio setup.</span></h2><p>If your product is clearly visible, Pixaro can create marketplace-ready visuals for ads, catalog, social media and online selling.</p>
+      <div class="actions"><a class="btn ghost" href="assets/pixaro-intro.mp4" target="_blank">▶ Play with sound</a></div><p class="cine-tip">Scroll ↓ ↑ to move the animation</p></div>
+  </div></div>
+</section>
+
+<section id="digital-solutions"><div class="wrap">
+  <div class="head reveal"><span class="eyebrow">Digital Business Solutions</span><h2>Websites, automation, design and live online tools.</h2><p>Explore our complete service range. Open available demos instantly, or contact us for a customized sample, quotation and solution based on your exact requirement.</p></div>
+  <div class="filters" role="group" aria-label="Filter solutions">
+    <button class="chip-btn" data-filter="all" aria-pressed="true">All (21)</button>
+    <button class="chip-btn" data-filter="live" aria-pressed="false">Live Demos (14)</button>
+    <button class="chip-btn" data-filter="web" aria-pressed="false">Websites &amp; Catalogs</button>
+    <button class="chip-btn" data-filter="tools" aria-pressed="false">Online Tools &amp; Automation</button>
+    <button class="chip-btn" data-filter="design" aria-pressed="false">Design</button>
+  </div>
+  <div class="sols">
+<article class="sol tile reveal" data-cat="web" data-live="1"><div class="sol-top"><span class="emoji" aria-hidden="true">🌐</span><span class="badge live"><i></i>Live Demo</span></div><h3>Small Business Website</h3><p>A professional, mobile-friendly website for small businesses to present company details, services, products and contact information online.</p><div class="sol-actions"><a class="btn sm grad" href="https://rajagencies.info/" target="_blank" rel="noopener">Open Live Demo ↗</a><a class="btn sm ghost" href="https://wa.me/919714629596?text=Hello%20Pixaro%2C%20I%20want%20details/demo%20for%3A%20Small%20Business%20Website" target="_blank" rel="noopener">Ask on WhatsApp</a></div></article>
+<article class="sol tile reveal" data-cat="design" data-live="0"><div class="sol-top"><span class="emoji" aria-hidden="true">🧊</span><span class="badge">Custom Service</span></div><h3>Product Image Enhancement with 3D Look</h3><p>Enhance catalog photos, mobile clicks or customer-shared images with better clarity, clean finishing, depth, lighting and a premium 3D-style presentation.</p><div class="sol-actions"><a class="btn sm grad" href="https://wa.me/919714629596?text=Hello%20Pixaro%2C%20I%20want%20details/demo%20for%3A%20Product%20Image%20Enhancement%20with%203D%20Look" target="_blank" rel="noopener">Request Sample / Quote</a></div></article>
+<article class="sol tile reveal" data-cat="web" data-live="1"><div class="sol-top"><span class="emoji" aria-hidden="true">🖥️</span><span class="badge live"><i></i>Live Demo</span></div><h3>Landing Page / Informative Website</h3><p>A focused one-page website for product information, campaigns, services, lead generation or business presentation with clear call-to-action buttons.</p><div class="sol-actions"><a class="btn sm grad" href="https://pxpixaro.github.io/OzoneLeaf-soil/" target="_blank" rel="noopener">Open Live Demo ↗</a><a class="btn sm ghost" href="https://wa.me/919714629596?text=Hello%20Pixaro%2C%20I%20want%20details/demo%20for%3A%20Landing%20Page%20/%20Informative%20Website" target="_blank" rel="noopener">Ask on WhatsApp</a></div></article>
+<article class="sol tile reveal" data-cat="web" data-live="1"><div class="sol-top"><span class="emoji" aria-hidden="true">📚</span><span class="badge live"><i></i>Live Demo</span></div><h3>Digital Product Catalog</h3><p>An online catalog that displays product ranges, images and details in an easy-to-share website format for customers and sales teams.</p><div class="sol-actions"><a class="btn sm grad" href="https://pxpixaro.github.io/RAJAGENCIESCATALOGHUB/" target="_blank" rel="noopener">Open Live Demo ↗</a><a class="btn sm ghost" href="https://wa.me/919714629596?text=Hello%20Pixaro%2C%20I%20want%20details/demo%20for%3A%20Digital%20Product%20Catalog" target="_blank" rel="noopener">Ask on WhatsApp</a></div></article>
+<article class="sol tile reveal" data-cat="web" data-live="1"><div class="sol-top"><span class="emoji" aria-hidden="true">🛍️</span><span class="badge live"><i></i>Live Demo</span></div><h3>Advanced Online Product Catalog</h3><p>A richer online catalog experience with organized products, categories, modern presentation and customer-friendly browsing.</p><div class="sol-actions"><a class="btn sm grad" href="https://pxpixaro.github.io/DrihaEnterprise/" target="_blank" rel="noopener">Open Live Demo ↗</a><a class="btn sm ghost" href="https://wa.me/919714629596?text=Hello%20Pixaro%2C%20I%20want%20details/demo%20for%3A%20Advanced%20Online%20Product%20Catalog" target="_blank" rel="noopener">Ask on WhatsApp</a></div></article>
+<article class="sol tile reveal" data-cat="design" data-live="0"><div class="sol-top"><span class="emoji" aria-hidden="true">✨</span><span class="badge">Custom Service</span></div><h3>Logo Creation</h3><p>Custom logo design for businesses, brands, shops, products and new ventures, prepared for digital use, print and social media.</p><div class="sol-actions"><a class="btn sm grad" href="https://wa.me/919714629596?text=Hello%20Pixaro%2C%20I%20want%20details/demo%20for%3A%20Logo%20Creation" target="_blank" rel="noopener">Request Sample / Quote</a></div></article>
+<article class="sol tile reveal" data-cat="tools" data-live="1"><div class="sol-top"><span class="emoji" aria-hidden="true">🧾</span><span class="badge live"><i></i>Live Demo</span></div><h3>Online Bill Format with Auto Calculation</h3><p>A browser-based bill format that automatically calculates totals and helps create fast, consistent customer bills.</p><div class="sol-actions"><a class="btn sm grad" href="https://pxpixaro.github.io/PIXAROBILLFORMATE/" target="_blank" rel="noopener">Open Live Demo ↗</a><a class="btn sm ghost" href="https://wa.me/919714629596?text=Hello%20Pixaro%2C%20I%20want%20details/demo%20for%3A%20Online%20Bill%20Format%20with%20Auto%20Calculation" target="_blank" rel="noopener">Ask on WhatsApp</a></div></article>
+<article class="sol tile reveal" data-cat="design" data-live="1"><div class="sol-top"><span class="emoji" aria-hidden="true">🎂</span><span class="badge live"><i></i>Live Demo</span></div><h3>Advanced Birthday Wishing Motion Template</h3><p>A personalized birthday wishing link with motion effects that can remain active for three days and then expire as required.</p><div class="sol-actions"><a class="btn sm grad" href="https://pxpixaro.github.io/MODERWISHING/" target="_blank" rel="noopener">Open Live Demo ↗</a><a class="btn sm ghost" href="https://wa.me/919714629596?text=Hello%20Pixaro%2C%20I%20want%20details/demo%20for%3A%20Advanced%20Birthday%20Wishing%20Motion%20Template" target="_blank" rel="noopener">Ask on WhatsApp</a></div></article>
+<article class="sol tile reveal" data-cat="design" data-live="1"><div class="sol-top"><span class="emoji" aria-hidden="true">🏷️</span><span class="badge live"><i></i>Live Demo</span></div><h3>Product Scheme & Offer Link</h3><p>A customized promotional page for product schemes, special offers, price benefits and sales campaigns based on customer requirements.</p><div class="sol-actions"><a class="btn sm grad" href="https://pxpixaro.github.io/PLATINUMCOACHFAN/" target="_blank" rel="noopener">Open Live Demo ↗</a><a class="btn sm ghost" href="https://wa.me/919714629596?text=Hello%20Pixaro%2C%20I%20want%20details/demo%20for%3A%20Product%20Scheme%20%26%20Offer%20Link" target="_blank" rel="noopener">Ask on WhatsApp</a></div></article>
+<article class="sol tile reveal" data-cat="tools" data-live="1"><div class="sol-top"><span class="emoji" aria-hidden="true">🗺️</span><span class="badge live"><i></i>Live Demo</span></div><h3>Salesman Tour Plan – Online Updated Version</h3><p>A shareable online tour-plan system for salesman routes, daily schedules and updates, customized according to business requirements.</p><div class="sol-actions"><a class="btn sm grad" href="https://pxpixaro.github.io/RajGroupTourDsr/" target="_blank" rel="noopener">Open Live Demo ↗</a><a class="btn sm ghost" href="https://wa.me/919714629596?text=Hello%20Pixaro%2C%20I%20want%20details/demo%20for%3A%20Salesman%20Tour%20Plan%20%E2%80%93%20Online%20Updated%20Version" target="_blank" rel="noopener">Ask on WhatsApp</a></div></article>
+<article class="sol tile reveal" data-cat="tools" data-live="1"><div class="sol-top"><span class="emoji" aria-hidden="true">🏏</span><span class="badge live"><i></i>Live Demo</span></div><h3>Online Cricket Score Card</h3><p>A digital cricket scorecard with automatic calculations for runs, wickets and other match details for local leagues and tournaments.</p><div class="sol-actions"><a class="btn sm grad" href="https://pxpixaro.github.io/RPL-RAJ-PREMIER-LEAGUE/" target="_blank" rel="noopener">Open Live Demo ↗</a><a class="btn sm ghost" href="https://wa.me/919714629596?text=Hello%20Pixaro%2C%20I%20want%20details/demo%20for%3A%20Online%20Cricket%20Score%20Card" target="_blank" rel="noopener">Ask on WhatsApp</a></div></article>
+<article class="sol tile reveal" data-cat="web" data-live="1"><div class="sol-top"><span class="emoji" aria-hidden="true">📖</span><span class="badge live"><i></i>Live Demo</span></div><h3>Online Live Flipbook</h3><p>Convert brochures, catalogs, profiles or presentations into an interactive page-turning flipbook that can be shared through a link.</p><div class="sol-actions"><a class="btn sm grad" href="https://pxpixaro.github.io/Flipbook/" target="_blank" rel="noopener">Open Live Demo ↗</a><a class="btn sm ghost" href="https://wa.me/919714629596?text=Hello%20Pixaro%2C%20I%20want%20details/demo%20for%3A%20Online%20Live%20Flipbook" target="_blank" rel="noopener">Ask on WhatsApp</a></div></article>
+<article class="sol tile reveal" data-cat="design" data-live="0"><div class="sol-top"><span class="emoji" aria-hidden="true">▶️</span><span class="badge">Custom Service</span></div><h3>YouTube Thumbnail Design</h3><p>High-impact YouTube thumbnails designed to improve visibility, communicate the video topic clearly and create a consistent channel look.</p><div class="sol-actions"><a class="btn sm grad" href="https://wa.me/919714629596?text=Hello%20Pixaro%2C%20I%20want%20details/demo%20for%3A%20YouTube%20Thumbnail%20Design" target="_blank" rel="noopener">Request Sample / Quote</a></div></article>
+<article class="sol tile reveal" data-cat="design" data-live="0"><div class="sol-top"><span class="emoji" aria-hidden="true">💌</span><span class="badge">Custom Service</span></div><h3>Digital Invitation Card</h3><p>Personalized digital invitation designs for weddings, birthdays, anniversaries, openings and other events in modern shareable formats.</p><div class="sol-actions"><a class="btn sm grad" href="https://wa.me/919714629596?text=Hello%20Pixaro%2C%20I%20want%20details/demo%20for%3A%20Digital%20Invitation%20Card" target="_blank" rel="noopener">Request Sample / Quote</a></div></article>
+<article class="sol tile reveal" data-cat="tools" data-live="1"><div class="sol-top"><span class="emoji" aria-hidden="true">📄</span><span class="badge live"><i></i>Live Demo</span></div><h3>Online Quotation with Direct PDF</h3><p>Create quotations online, generate a PDF instantly and share the completed quotation directly with customers through WhatsApp.</p><div class="sol-actions"><a class="btn sm grad" href="https://pxpixaro.github.io/SwaminarayanQT/" target="_blank" rel="noopener">Open Live Demo ↗</a><a class="btn sm ghost" href="https://wa.me/919714629596?text=Hello%20Pixaro%2C%20I%20want%20details/demo%20for%3A%20Online%20Quotation%20with%20Direct%20PDF" target="_blank" rel="noopener">Ask on WhatsApp</a></div></article>
+<article class="sol tile reveal" data-cat="tools" data-live="1"><div class="sol-top"><span class="emoji" aria-hidden="true">💰</span><span class="badge live"><i></i>Live Demo</span></div><h3>Online Customer Pricebook & Order Sharing</h3><p>A customer-friendly online pricebook where product prices can be updated and orders can be shared as PDF or text through WhatsApp.</p><div class="sol-actions"><a class="btn sm grad" href="https://pxpixaro.github.io/RAJGROUPPRICEBOOK/" target="_blank" rel="noopener">Open Live Demo ↗</a><a class="btn sm ghost" href="https://wa.me/919714629596?text=Hello%20Pixaro%2C%20I%20want%20details/demo%20for%3A%20Online%20Customer%20Pricebook%20%26%20Order%20Sharing" target="_blank" rel="noopener">Ask on WhatsApp</a></div></article>
+<article class="sol tile reveal" data-cat="web" data-live="1"><div class="sol-top"><span class="emoji" aria-hidden="true">🪪</span><span class="badge live"><i></i>Live Demo</span></div><h3>Digital Visiting Card</h3><p>A modern digital visiting card for sharing business identity, contact details and links, with design support for JPG, CDR or PSD formats.</p><div class="sol-actions"><a class="btn sm grad" href="https://pxpixaro.github.io/DIGITALVISITINGCARD/" target="_blank" rel="noopener">Open Live Demo ↗</a><a class="btn sm ghost" href="https://wa.me/919714629596?text=Hello%20Pixaro%2C%20I%20want%20details/demo%20for%3A%20Digital%20Visiting%20Card" target="_blank" rel="noopener">Ask on WhatsApp</a></div></article>
+<article class="sol tile reveal" data-cat="tools" data-live="0"><div class="sol-top"><span class="emoji" aria-hidden="true">⚙️</span><span class="badge">Custom Service</span></div><h3>Advanced Excel VBA Automation</h3><p>Custom Excel VBA code that turns repetitive, time-consuming work into fast automated reports, calculations and business workflows.</p><div class="sol-actions"><a class="btn sm grad" href="https://wa.me/919714629596?text=Hello%20Pixaro%2C%20I%20want%20details/demo%20for%3A%20Advanced%20Excel%20VBA%20Automation" target="_blank" rel="noopener">Request Sample / Quote</a></div></article>
+<article class="sol tile reveal" data-cat="design" data-live="0"><div class="sol-top"><span class="emoji" aria-hidden="true">📘</span><span class="badge">Custom Service</span></div><h3>Brochure Design</h3><p>Professional brochures for products, services, company profiles and promotions, suitable for digital sharing and print use.</p><div class="sol-actions"><a class="btn sm grad" href="https://wa.me/919714629596?text=Hello%20Pixaro%2C%20I%20want%20details/demo%20for%3A%20Brochure%20Design" target="_blank" rel="noopener">Request Sample / Quote</a></div></article>
+<article class="sol tile reveal" data-cat="design" data-live="0"><div class="sol-top"><span class="emoji" aria-hidden="true">📢</span><span class="badge">Custom Service</span></div><h3>Advertisement Poster Design</h3><p>Creative promotional posters for product launches, schemes, events, seasonal campaigns and business advertisements.</p><div class="sol-actions"><a class="btn sm grad" href="https://wa.me/919714629596?text=Hello%20Pixaro%2C%20I%20want%20details/demo%20for%3A%20Advertisement%20Poster%20Design" target="_blank" rel="noopener">Request Sample / Quote</a></div></article>
+<article class="sol tile reveal" data-cat="web" data-live="1"><div class="sol-top"><span class="emoji" aria-hidden="true">🏢</span><span class="badge live"><i></i>Live Demo</span></div><h3>Digital Business Details Page</h3><p>A complete online business-details page to present company information, services, contact options and important links in one place.</p><div class="sol-actions"><a class="btn sm grad" href="https://pxpixaro.github.io/Pixaroisfuture/" target="_blank" rel="noopener">Open Live Demo ↗</a><a class="btn sm ghost" href="https://wa.me/919714629596?text=Hello%20Pixaro%2C%20I%20want%20details/demo%20for%3A%20Digital%20Business%20Details%20Page" target="_blank" rel="noopener">Ask on WhatsApp</a></div></article>
+  </div>
+  <div class="panel note reveal"><div><h3>Need a similar solution with your own brand and business rules?</h3><p>Share your idea, sample, Excel format, product list or workflow. We can customize the design, calculations, fields and WhatsApp sharing process.</p></div><a class="btn grad" href="https://wa.me/919714629596?text=Hello%20Pixaro%2C%20I%20want%20a%20custom%20digital%20business%20solution." target="_blank" rel="noopener">Discuss Custom Project</a></div>
+</div></section>
+
+<section><div class="wrap panel reveal">
+  <div class="head"><span class="eyebrow">Brand Visuals</span><h2>Logos and brand work.</h2></div>
+  <div class="logos">
+    <div><img src="assets/web/brand1.webp" alt="Ozone Leaf &amp; Soil logo" loading="lazy"></div>
+    <div><img src="assets/web/brand2.webp" alt="Swami Narayan logo" loading="lazy"></div>
+    <div><img src="assets/web/brand3.webp" alt="Raj Group logo" loading="lazy"></div>
+    <div><img src="assets/web/brand4.webp" alt="Driha Enterprise logo" loading="lazy"></div>
+  </div>
+</div></section>
+
+<section id="proof"><div class="wrap">
+  <div class="head reveal"><span class="eyebrow">Before / After Proof</span><h2>See the difference on <span class="shine">real products.</span></h2><p>Tap any page to open it full size.</p></div>
+  <div class="proof" id="gallery"><a class="shot reveal" href="assets/catalog/catalog_01.jpg" target="_blank"><img src="assets/web/cat1.webp" alt="Catalog page 1" loading="lazy" width="453" height="640"></a><a class="shot reveal" href="assets/catalog/catalog_02.jpg" target="_blank"><img src="assets/web/cat2.webp" alt="Catalog page 2" loading="lazy" width="453" height="640"></a><a class="shot reveal" href="assets/catalog/catalog_03.jpg" target="_blank"><img src="assets/web/cat3.webp" alt="Catalog page 3" loading="lazy" width="453" height="640"></a><a class="shot reveal" href="assets/catalog/catalog_04.jpg" target="_blank"><img src="assets/web/cat4.webp" alt="Catalog page 4" loading="lazy" width="453" height="640"></a><a class="shot reveal" href="assets/catalog/catalog_05.jpg" target="_blank"><img src="assets/web/cat5.webp" alt="Catalog page 5" loading="lazy" width="453" height="640"></a><a class="shot reveal" href="assets/catalog/catalog_06.jpg" target="_blank"><img src="assets/web/cat6.webp" alt="Catalog page 6" loading="lazy" width="453" height="640"></a><a class="shot reveal" href="assets/catalog/catalog_07.jpg" target="_blank"><img src="assets/web/cat7.webp" alt="Catalog page 7" loading="lazy" width="453" height="640"></a><a class="shot reveal" href="assets/catalog/catalog_08.jpg" target="_blank"><img src="assets/web/cat8.webp" alt="Catalog page 8" loading="lazy" width="453" height="640"></a></div>
+  <div class="actions"><a class="btn grad" href="#contact">Request Demo</a><a class="btn ghost" href="assets/docs/pixaro-catalog.pdf" target="_blank">Open Catalog PDF</a></div>
+</div></section>
+
+<section id="process"><div class="wrap">
+  <div class="head reveal"><span class="eyebrow">Process</span><h2>Simple method, professional result.</h2></div>
+  <ol class="g4"><li class="tile card reveal"><span class="num">1</span><h3>Send Product Photo</h3><p>Send mobile click, catalog image or product photo where the product is clearly visible.</p></li><li class="tile card reveal"><span class="num">2</span><h3>We Clean &amp; Enhance</h3><p>Background, sharpness, lighting, shadows, alignment and product finishing are improved.</p></li><li class="tile card reveal"><span class="num">3</span><h3>Get Demo Approval</h3><p>Check one sample output before confirming bulk work or full catalog editing.</p></li><li class="tile card reveal"><span class="num">4</span><h3>Final Delivery</h3><p>Receive clean JPG and transparent PNG files ready for listing, ads and catalogs.</p></li></ol>
+</div></section>
+
+<section><div class="wrap panel cta reveal">
+  <div><span class="eyebrow">Free Sample Demo</span><h2>Send one product image and check the output first.</h2><p>No need for studio setup. Send a clear product photo and get a professional demo before bulk order.</p></div>
+  <a class="btn grad" href="https://wa.me/919714629596" target="_blank" rel="noopener">Send Sample Now</a>
+</div></section>
+
+<section id="contact"><div class="wrap">
+  <div class="head reveal"><span class="eyebrow">Contact</span><h2>Let’s upgrade your product visuals.</h2></div>
+  <div class="contact">
+    <div class="panel reveal"><h3>Pixaro</h3><p>Product image editing and creative design support for sellers, brands, manufacturers and catalog businesses.</p>
+      <div class="info"><div><b>WhatsApp</b>Send one sample image for demo.</div><div><b>Output</b>Transparent PNG + Clean JPG</div><div><b>Use Case</b>Amazon, Flipkart, Meesho, Shopify, catalogs and ads.</div></div>
+    </div>
+    <div class="panel reveal"><form id="enquiry">
+      <div class="two"><input name="Name" placeholder="Your Name" aria-label="Your Name" autocomplete="name"><input name="Mobile" type="tel" placeholder="Mobile / WhatsApp" aria-label="Mobile / WhatsApp" autocomplete="tel"></div>
+      <div class="two"><input name="Business" placeholder="Business / Brand Name" aria-label="Business / Brand Name"><select name="Service" aria-label="Service"><option>Product Image Editing</option><option>Landing Page</option><option>Informative Website</option><option>Celebration Card</option><option>Wishing Card Digital</option><option>Scheme Offer Products</option><option>Website / Digital Business Solution</option><option>Excel VBA Automation</option><option>Logo / Brochure / Poster Design</option></select></div>
+      <textarea name="Requirement" placeholder="Tell us your requirement" aria-label="Requirement"></textarea>
+      <button class="btn grad" type="submit">Continue on WhatsApp</button>
+    </form></div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap panel foot">
+  <div><a href="https://wa.me/919714629596" target="_blank" rel="noopener" aria-label="Pixaro WhatsApp"><img src="assets/web/logo.webp" alt="Pixaro logo" loading="lazy"></a><p>Professional product image editing, background removal, retouching, realistic depth, PNG/JPG output and creative design services.</p></div>
+  <nav><h3>Quick Links</h3><a href="#services">Services</a><a href="#digital-solutions">Digital Solutions</a><a href="#proof">Before / After</a><a href="#contact">Contact</a></nav>
+  <nav><h3>Documents</h3><a href="assets/docs/pixaro-services.pdf" target="_blank">Service PDF</a><a href="assets/docs/pixaro-catalog.pdf" target="_blank">Catalog PDF</a><a href="assets/PIXARO.pdf" target="_blank">Pixaro PDF</a></nav>
+  <div class="copy">© 2026 Pixaro. All rights reserved.</div>
+</div></footer>
+<div class="guide">
+  <div class="bubble" id="bubble" hidden>
+    <p><b>Namaste! 🙏 Welcome to Pixaro.</b><br>What would you like to see?</p>
+    <div>
+      <a href="#services" data-say="Here are our image services.">✂️ Services</a>
+      <a href="#digital-solutions" data-say="21 solutions, many with live demos.">💻 Digital Solutions</a>
+      <a href="#proof" data-say="See real before and after work.">🖼️ Before / After</a>
+      <a href="#process" data-say="Just 4 simple steps.">🪜 Process</a>
+      <a href="#contact" data-say="Fill the form, it opens in WhatsApp.">📞 Contact</a>
+      <a href="assets/docs/pixaro-services.pdf" target="_blank">📄 Service PDF</a>
+      <a href="assets/docs/pixaro-catalog.pdf" target="_blank">📘 Catalog PDF</a>
+      <a href="#digital-solutions" data-live>🚀 Live Demos</a>
+      <a class="wide" href="https://wa.me/919714629596?text=Hello%20Pixaro%2C%20I%20want%20a%20free%20sample%20demo." target="_blank" rel="noopener">Get Free Demo on WhatsApp</a>
+    </div>
+  </div>
+  <span class="hint">Need help? 👋</span>
+  <button class="girl" aria-label="Open Pixaro assistant" aria-expanded="false" aria-controls="bubble"><svg viewBox="40 12 176 564" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<defs>
+  <linearGradient id="hair" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7a4a2c"/><stop offset=".35" stop-color="#3b2013"/><stop offset=".6" stop-color="#5a331f"/><stop offset="1" stop-color="#160a05"/></linearGradient>
+  <radialGradient id="skin" gradientUnits="userSpaceOnUse" cx="108" cy="82" r="190"><stop offset="0" stop-color="#ffe2c8"/><stop offset=".3" stop-color="#f6c39c"/><stop offset=".75" stop-color="#dd9a70"/><stop offset="1" stop-color="#c07c55"/></radialGradient>
+  <radialGradient id="tee" gradientUnits="userSpaceOnUse" cx="104" cy="206" r="130"><stop offset="0" stop-color="#4b443a"/><stop offset=".55" stop-color="#231f19"/><stop offset="1" stop-color="#0b0a08"/></radialGradient>
+  <radialGradient id="iris"><stop offset="0" stop-color="#a8672f"/><stop offset=".75" stop-color="#5a3318"/><stop offset="1" stop-color="#2a1508"/></radialGradient>
+  <linearGradient id="lip" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a8323f"/><stop offset="1" stop-color="#e06a72"/></linearGradient>
+  <radialGradient id="blush"><stop offset="0" stop-color="#f0706c" stop-opacity=".55"/><stop offset="1" stop-color="#f0706c" stop-opacity="0"/></radialGradient>
+  <radialGradient id="glow"><stop offset="0" stop-color="#fff" stop-opacity=".7"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+
+  <linearGradient id="pant" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#d8c48f"/><stop offset=".28" stop-color="#fff6da"/><stop offset=".55" stop-color="#ecdcae"/><stop offset=".8" stop-color="#fbf0cd"/><stop offset="1" stop-color="#cdb677"/></linearGradient>
+  <linearGradient id="goldm" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbe7a6"/><stop offset=".5" stop-color="#d9ad45"/><stop offset="1" stop-color="#a87d1d"/></linearGradient>
+</defs>
+<ellipse cx="120" cy="564" rx="62" ry="8" fill="#b8932f" opacity=".22"/>
+<!-- long hair behind -->
+<path d="M120 22C84 22 73 50 74 82C75 116 56 138 66 172C70 192 86 204 100 196C92 176 98 150 104 132L136 132C142 150 150 178 140 198C156 208 174 192 176 170C182 136 165 116 166 82C167 50 156 22 120 22Z" fill="url(#hair)"/>
+<!-- legs: slim trousers -->
+<path d="M99 252C92 270 87 292 89 318C92 380 98 440 100 536L115 536C118 460 119 380 120 312C121 380 122 460 125 536L140 536C142 440 148 380 151 318C153 292 148 270 141 252Z" fill="url(#pant)"/>
+<path d="M120 292L120 314M104 330Q108 420 107 528M136 330Q132 420 133 528" fill="none" stroke="#b79d5c" stroke-width="1.4" opacity=".55"/>
+<!-- heels -->
+<path d="M100 534L115 534L116 548C112 560 98 566 88 564C84 562 86 557 92 555C98 551 100 544 100 534Z" fill="url(#goldm)"/>
+<path d="M125 534L140 534C140 544 142 551 148 555C154 557 156 562 152 564C142 566 128 560 124 548Z" fill="url(#goldm)"/>
+<path d="M113 548L112 564M127 548L128 564" stroke="#a87d1d" stroke-width="2.4"/>
+<!-- resting arm, hand near hip -->
+<path d="M90 156C80 162 76 190 70 214C68 222 72 232 80 244L94 262C99 266 104 261 101 256L84 224C88 208 94 190 98 176Z" fill="url(#skin)"/>
+<!-- waving arm -->
+<g class="arm">
+  <path d="M150 158C160 168 164 192 170 206L180 168L190 170L180 220C176 230 166 230 160 220C154 208 146 188 142 176Z" fill="url(#skin)"/>
+  <path d="M180 172C175 162 174 154 177 152C180 151 182 158 183 160C181 146 182 138 185 138C188 138 188 150 189 156C189 142 191 134 194 135C197 136 195 148 195 156C197 146 200 141 202 143C204 146 200 156 199 162C199 170 196 176 190 176Z" fill="url(#skin)"/>
+</g>
+<!-- fitted T-shirt -->
+<path d="M109 128C103 138 90 140 86 150C80 160 78 172 76 182L92 190L97 176C100 200 106 218 102 236C101 244 99 249 98 256L142 256C141 249 139 244 138 236C134 218 140 200 143 176L148 188L164 180C161 168 158 156 153 149C147 140 137 138 131 128C127 142 113 142 109 128Z" fill="url(#tee)"/>
+<path d="M109 128C113 142 127 142 131 128M77 181L92 189M148 187L163 179" fill="none" stroke="#e9c766" stroke-width="2.4" stroke-linecap="round"/>
+<image href="assets/web/logo-light.webp" x="99" y="166" width="42" height="17" preserveAspectRatio="xMidYMid meet"/>
+<!-- belt -->
+<path d="M98 252L142 252L143 262L97 262Z" fill="url(#goldm)"/><rect x="114" y="251" width="12" height="12" rx="3" fill="#fff4c8" stroke="#a87d1d" stroke-width="1.5"/>
+<g transform="translate(43.2 12.3) scale(.64)">
+<g class="head">
+  <path d="M109 146L109 182C113 192 127 192 131 182L131 146Z" fill="url(#skin)"/>
+  <path d="M106 156C114 168 126 168 134 156L134 148L106 148Z" fill="#d9976f" opacity=".55"/>
+  <ellipse cx="74" cy="108" rx="7" ry="11" fill="#eeb68f"/><ellipse cx="166" cy="108" rx="7" ry="11" fill="#eeb68f"/>
+  <circle cx="73" cy="121" r="4" fill="#e2b947"/><circle cx="167" cy="121" r="4" fill="#e2b947"/>
+  <path d="M120 44C89 44 76 68 77 98C78 128 100 163 120 164C140 163 162 128 163 98C164 68 151 44 120 44Z" fill="url(#skin)"/>
+  <!-- brows -->
+  <path d="M87 85Q98 78 109 84M131 84Q142 78 153 85" fill="none" stroke="#3a2115" stroke-width="3" stroke-linecap="round"/>
+  <!-- eyes -->
+  <ellipse cx="98" cy="98" rx="10" ry="7.5" fill="#fff"/><ellipse cx="142" cy="98" rx="10" ry="7.5" fill="#fff"/>
+  <g class="pupil">
+    <circle cx="98" cy="98" r="6" fill="url(#iris)"/><circle cx="142" cy="98" r="6" fill="url(#iris)"/>
+    <circle cx="98" cy="98" r="2.8" fill="#140a05"/><circle cx="142" cy="98" r="2.8" fill="#140a05"/>
+    <circle cx="100" cy="96" r="1.7" fill="#fff"/><circle cx="144" cy="96" r="1.7" fill="#fff"/>
+  </g>
+  <g class="lids"><ellipse cx="98" cy="98" rx="11" ry="8.5" fill="#f2bf99"/><ellipse cx="142" cy="98" rx="11" ry="8.5" fill="#f2bf99"/></g>
+  <path d="M87 97Q97 87 109 95L112 92M131 95Q143 87 153 97M131 95L128 92" fill="none" stroke="#24130b" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M89 94L84 91M93 91L90 87M151 94L156 91M147 91L150 87" stroke="#24130b" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M121 102Q117 116 115 119Q119 123 124 120" fill="none" stroke="#cf8d66" stroke-width="2" stroke-linecap="round"/>
+  <ellipse cx="90" cy="119" rx="14" ry="9" fill="url(#blush)"/><ellipse cx="150" cy="119" rx="14" ry="9" fill="url(#blush)"/><ellipse cx="108" cy="68" rx="24" ry="15" fill="url(#glow)" opacity=".6"/><ellipse cx="120" cy="116" rx="5" ry="4" fill="url(#glow)"/><ellipse cx="120" cy="156" rx="12" ry="5" fill="url(#glow)" opacity=".6"/>
+  <!-- smile -->
+  <path d="M103 131Q112 126 120 130Q128 126 137 131Q120 135 103 131Z" fill="#a8323f"/>
+  <path d="M104 131Q120 135 136 131Q131 148 120 148Q109 148 104 131Z" fill="url(#lip)"/>
+  <path d="M107 133Q120 136 133 133Q128 140 120 140Q112 140 107 133Z" fill="#fff"/>
+  <!-- front hair -->
+  <path d="M120 34C84 34 66 62 70 108C71 124 68 140 62 150C80 142 80 116 80 98C100 94 126 80 138 58C142 76 154 88 161 94C161 118 162 140 180 152C172 136 170 122 171 104C174 62 156 34 120 34Z" fill="url(#hair)"/>
+  <ellipse cx="102" cy="52" rx="30" ry="9" fill="url(#glow)" opacity=".35" transform="rotate(-14 102 52)"/>
+  <path d="M66 112C64 150 56 170 62 196M176 112C178 150 188 172 178 198" fill="none" stroke="#9a6440" stroke-width="3" stroke-linecap="round" opacity=".5"/>
+  <path d="M92 50C108 40 134 40 148 52M84 66C94 56 108 52 120 50" fill="none" stroke="#7a4d33" stroke-width="2.5" stroke-linecap="round" opacity=".6"/>
+</g>
+</g>
+</svg>
+</button>
+</div>
+
+<script>
+(() => {
+  const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
+  const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  // mobile menu
+  const menu = $("#menu"), burger = $(".burger");
+  const setMenu = open => { menu.classList.toggle("open", open); burger.setAttribute("aria-expanded", open); };
+  burger.onclick = () => setMenu(!menu.classList.contains("open"));
+  menu.onclick = () => setMenu(false);
+
+  // scroll progress, one update per frame
+  const bar = $(".progress");
+  let queued = false;
+  const paint = () => { queued = false; const max = document.documentElement.scrollHeight - innerHeight; bar.style.transform = `scaleX(${max > 0 ? scrollY / max : 0})`; };
+  addEventListener("scroll", () => { if (!queued) { queued = true; requestAnimationFrame(paint); } }, { passive: true });
+
+  // reveal on scroll
+  const io = new IntersectionObserver(es => es.filter(e => e.isIntersecting).forEach((e, i) => {
+    e.target.style.transitionDelay = `${Math.min(i, 5) * 70}ms`;
+    e.target.classList.add("in"); io.unobserve(e.target);
+    setTimeout(() => e.target.style.transitionDelay = "", 1100);
+  }), { rootMargin: "0px 0px -8% 0px" });
+  $$(".reveal").forEach(el => io.observe(el));
+
+  // current section in menu
+  const spy = new IntersectionObserver(es => es.forEach(e => {
+    const a = $(`a[href="#${e.target.id}"]`, menu); if (a) a.classList.toggle("on", e.isIntersecting);
+  }), { rootMargin: "-45% 0px -50% 0px" });
+  $$("main section[id]").forEach(s => spy.observe(s));
+
+  // pause off-screen animation
+  const idle = new IntersectionObserver(es => es.forEach(e => e.target.classList.toggle("off", !e.isIntersecting)));
+  $$(".hero,.marquee").forEach(el => idle.observe(el));
+
+  // before / after slider, sweeps once to show it can be dragged
+  const cmp = $(".compare"), range = $("input", cmp);
+  const set = v => { cmp.style.setProperty("--p", v + "%"); range.value = v; };
+  let touched = calm;
+  range.addEventListener("input", () => { touched = true; set(range.value); });
+  range.addEventListener("pointerdown", () => touched = true);
+  let t0;
+  const sweep = t => { t0 ??= t; const k = (t - t0) / 2600; if (touched || k >= 1) return; set(50 + 32 * Math.sin(k * Math.PI * 2)); requestAnimationFrame(sweep); };
+  if (!touched) requestAnimationFrame(sweep);
+
+  const press = (group, btn) => group.forEach(b => b.setAttribute("aria-pressed", b === btn));
+  const pairs = $$("[data-pair]");
+  pairs.forEach(b => b.onclick = () => {
+    press(pairs, b); touched = true; set(50);
+    $(".before", cmp).src = `assets/web/${b.dataset.pair}-before.webp`;
+    $(".after", cmp).src = `assets/web/${b.dataset.pair}-after.webp`;
+  });
+
+  // solution filters
+  const filters = $$("[data-filter]");
+  filters.forEach(b => b.onclick = () => {
+    press(filters, b);
+    const f = b.dataset.filter;
+    $$(".sol").forEach(c => { c.hidden = !(f === "all" || (f === "live" ? c.dataset.live === "1" : c.dataset.cat === f)); c.classList.add("in"); });
+  });
+
+  // light follows the mouse on glass tiles
+  if (matchMedia("(hover: hover)").matches && !calm) document.addEventListener("pointermove", e => {
+    const t = e.target.closest(".tile"); if (!t) return;
+    const r = t.getBoundingClientRect();
+    t.style.setProperty("--x", e.clientX - r.left + "px"); t.style.setProperty("--y", e.clientY - r.top + "px");
+  }, { passive: true });
+
+  // number count-up
+  if (!calm) $$("[data-count]").forEach(el => {
+    let s; const end = +el.dataset.count;
+    const step = t => { s ??= t; const k = Math.min((t - s) / 1200, 1); el.textContent = Math.round(end * (1 - (1 - k) ** 3)); if (k < 1) requestAnimationFrame(step); };
+    requestAnimationFrame(step);
+    setTimeout(() => el.textContent = end, 1500);
+  });
+
+  // 3D logo
+  const spin = $(".logo3d .spin");
+  for (let z = 14; z >= 0; z--) {
+    const i = new Image(); i.src = "assets/web/logo.webp"; i.alt = "";
+    if (z) i.className = "side";
+    i.style.transform = `translateZ(${-z * 1.6}px)`;
+    spin.appendChild(i);
+  }
+
+  // assistant
+  const guide = $(".guide"), girl = $(".girl"), bubble = $("#bubble"), say = $("p", bubble), hello = say.innerHTML;
+  let closing;
+  const show = open => {
+    clearTimeout(closing);
+    bubble.hidden = !open; guide.classList.toggle("open", open); girl.setAttribute("aria-expanded", open);
+    if (!open) say.innerHTML = hello;
+  };
+  guide.addEventListener("pointerenter", e => e.pointerType === "mouse" && show(true));
+  guide.addEventListener("pointerleave", e => { if (e.pointerType === "mouse") closing = setTimeout(() => show(false), 600); });
+  girl.addEventListener("click", e => show(e.pointerType === "mouse" ? true : bubble.hidden));
+  addEventListener("keydown", e => e.key === "Escape" && show(false));
+  document.addEventListener("pointerdown", e => !guide.contains(e.target) && show(false));
+  $$("a", bubble).forEach(a => {
+    a.addEventListener("pointerenter", () => { if (a.dataset.say) say.textContent = a.dataset.say; });
+    a.addEventListener("click", () => { if ("live" in a.dataset) $("[data-filter=live]").click(); show(false); });
+  });
+
+  // pointer: logo tilts, eyes and head follow. One update per frame.
+  const tilt = $(".logo3d"), navLogo = $("header .nav>a img");
+  let px = 0, py = 0, moving = false;
+  const follow = () => {
+    moving = false;
+    const lean = (el, deg) => {
+      const r = el.getBoundingClientRect();
+      const dx = Math.max(-1, Math.min(1, (px - r.left - r.width / 2) / 500)), dy = Math.max(-1, Math.min(1, (py - r.top - r.height / 2) / 400));
+      el.style.setProperty("--rx", `${-dy * deg}deg`); el.style.setProperty("--ry", `${dx * deg * 1.5}deg`);
+      return [dx, dy];
+    };
+    lean(tilt, 22); lean(navLogo, 18);
+    const r = girl.getBoundingClientRect();
+    const x = Math.max(-1, Math.min(1, (px - r.left - r.width / 2) / 400)), y = Math.max(-1, Math.min(1, (py - r.top - r.height / 3) / 400));
+    girl.style.setProperty("--ex", x * 3 + "px"); girl.style.setProperty("--ey", y * 2 + "px"); girl.style.setProperty("--tilt", x * 4 + "deg");
+  };
+  const aim = e => { px = e.clientX; py = e.clientY; if (!moving) { moving = true; requestAnimationFrame(follow); } };
+  if (!calm) { addEventListener("pointermove", aim, { passive: true }); addEventListener("pointerdown", aim, { passive: true }); }
+
+  // background: gold light waves and sparkles, 30 fps at 1x resolution
+  const cv = $("#bg"), g = cv.getContext("2d");
+  let w, h, dots = [], last = 0;
+  const size = () => {
+    w = cv.width = cv.clientWidth; h = cv.height = cv.clientHeight;
+    dots = Array.from({ length: w < 700 ? 22 : 46 }, () => ({ x: Math.random() * w, y: Math.random() * h, r: 1 + Math.random() * 2.6, v: .2 + Math.random() * .6, o: Math.random() * 6 }));
+  };
+  const draw = t => {
+    g.clearRect(0, 0, w, h);
+    g.lineWidth = 1.2;
+    for (let n = 0; n < 5; n++) {
+      g.strokeStyle = `rgba(190,140,14,${.30 - n * .04})`;
+      g.beginPath();
+      for (let x = 0; x <= w + 24; x += 24) g.lineTo(x, h * .68 + n * 22 + Math.sin(x / 210 + t / 2400 + n * .55) * 55 + Math.sin(x / 90 - t / 3100) * 12);
+      g.stroke();
+    }
+    for (const d of dots) {
+      d.y -= d.v; if (d.y < -6) d.y = h + 6;
+      g.fillStyle = `rgba(206,158,36,${.3 + .35 * Math.sin(t / 600 + d.o)})`;
+      g.beginPath(); g.moveTo(d.x, d.y - d.r * 2); g.lineTo(d.x + d.r, d.y); g.lineTo(d.x, d.y + d.r * 2); g.lineTo(d.x - d.r, d.y); g.fill();
+    }
+  };
+  const loop = t => { if (t - last > 32) { last = t; draw(t); } requestAnimationFrame(loop); };
+  size(); addEventListener("resize", size);
+  if (calm) draw(0); else requestAnimationFrame(loop);
+
+  // logo animation follows the scroll wheel, forwards and backwards
+  const cine = $(".cine"), screen = $(".cine-screen", cine), film = $("canvas", cine), fx = film.getContext("2d");
+  const total = +cine.dataset.frames, shots = [];
+  let want = 0, now = 0, drawn = -1, running = false;
+  const nearest = i => { for (let d = 0; d < total; d++) for (const k of [i - d, i + d]) if (shots[k]?.complete && shots[k].naturalWidth) return shots[k]; };
+  const render = () => {
+    now += (want - now) * (calm ? 1 : .16);                 // easing makes wheel steps glide
+    const i = Math.round(now * (total - 1)), img = nearest(i);
+    if (img && img !== drawn) { fx.drawImage(img, 0, 0, 900, 900); drawn = img; }
+    screen.style.setProperty("--k", now.toFixed(4));
+    if (Math.abs(want - now) > .001) requestAnimationFrame(render); else running = false;
+  };
+  const kick = () => { if (!running) { running = true; requestAnimationFrame(render); } };
+  const track = () => {
+    const r = cine.getBoundingClientRect(), span = r.height - innerHeight;
+    want = Math.max(0, Math.min(1, span > 50 ? -r.top / span : (innerHeight - r.top) / (innerHeight + r.height)));
+    kick();
+  };
+  const loadShots = () => { for (let i = 0; i < total; i++) { const im = new Image(); im.onload = () => { drawn = -1; kick(); }; im.src = `assets/web/intro/f${String(i + 1).padStart(2, "0")}.webp`; shots[i] = im; } };
+  new IntersectionObserver(([e], o) => { if (e.isIntersecting) { loadShots(); o.disconnect(); } }, { rootMargin: "900px 0px" }).observe(cine);
+  addEventListener("scroll", track, { passive: true }); addEventListener("resize", track); track();
+
+  // enquiry form -> WhatsApp message with the filled details
+  $("#enquiry").addEventListener("submit", e => {
+    e.preventDefault();
+    const lines = [...new FormData(e.target)].filter(([, v]) => v.trim()).map(([k, v]) => `${k}: ${v.trim()}`);
+    window.open("https://wa.me/919714629596?text=" + encodeURIComponent("Hello Pixaro,\n" + lines.join("\n")), "_blank", "noopener");
+  });
+})();
+</script>
 </body>
 </html>
